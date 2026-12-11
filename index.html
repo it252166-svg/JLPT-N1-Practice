@@ -1,0 +1,339 @@
+
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>N1 - JLPT N1 Practice</title>
+    <link rel="stylesheet" href="style.css">
+
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#f8dce5">
+
+</head>
+<body>
+
+    <header>
+        <h1>N1</h1>
+        <p>JLPT N1 Practice</p>
+    </header>
+
+    
+<main>
+    <h2>カテゴリーを選択してください</h2>
+
+    <div class="categories">
+        <button onclick="selectCategory('vocabulary')">
+            文字・語彙
+        </button>
+        <button onclick="showShinKanzenChapters()">
+    新完全マスター N1 語彙
+        </button>
+
+        <button onclick="showShinKanzenGrammarChapters()">
+    新完全マスター N1 文法
+</button>
+
+        <button onclick="selectCategory('reading')">
+            読解
+        </button>
+
+        <button onclick="selectCategory('listening')">
+            聴解
+        </button>
+        
+<button id="review-button" onclick="showReview()">
+    間違えた問題を復習
+</button>
+
+    </div>
+    <!-- Vocabulary Chapter Screen -->
+<section id="chapter-screen" hidden>
+
+    <button onclick="backToCategories()">
+        ← 戻る
+    </button>
+
+    <h2 id="chapter-title">Vocabulary Chapters</h2>
+
+    <p>Chapterを選んでください。</p>
+
+    <div id="chapter-list" class="chapter-list"></div>
+
+</section>
+<!-- 新完全マスター Chapter Screen -->
+<section id="shin-kanzen-chapter-screen" hidden>
+     <button onclick="backToCategories()">
+        ← 戻る
+    </button>
+
+    <h2>新完全マスター N1 語彙</h2>
+
+    <p>Chapterを選んでください。</p>
+
+    <div id="shin-kanzen-chapter-list" class="chapter-list"></div>
+
+
+
+</section>
+<!-- 新完全マスター 文法 Chapter Screen -->
+<section id="shin-kanzen-grammar-chapter-screen" hidden>
+
+    <button onclick="backToCategories()">
+        ← 戻る
+    </button>
+
+    <h2>新完全マスター N1 文法</h2>
+
+    <p>Chapterを選んでください。</p>
+
+    <div
+        id="shin-kanzen-grammar-chapter-list"
+        class="chapter-list">
+    </div>
+
+</section>
+<!-- 新完全マスター 文法 Study Screen -->
+<section id="shin-kanzen-grammar-study-screen" hidden>
+
+    <h2 id="shin-grammar-study-chapter-title">
+        新完全マスター N1 文法
+    </h2>
+
+    <h3>文法学習</h3>
+
+    <p id="shin-grammar-study-number">文法 1 / 10</p>
+
+    <div class="vocabulary-card">
+
+        <h2 id="shin-grammar-study-title"></h2>
+
+        <p>
+            接続：
+            <span id="shin-grammar-study-connection"></span>
+        </p>
+
+        <p>
+            意味：
+            <span id="shin-grammar-study-meaning"></span>
+        </p>
+
+        <p>
+            မြန်မာအဓိပ္ပာယ်：
+            <span id="shin-grammar-study-meaning-my"></span>
+        </p>
+
+        <p>
+            例文：
+            <span id="shin-grammar-study-example"></span>
+        </p>
+
+        <p>
+            解説：
+            <span id="shin-grammar-study-explanation"></span>
+        </p>
+
+    </div>
+
+   <button
+    id="previous-shin-grammar-button"
+    onclick="previousShinKanzenGrammar()">
+    前の文法
+</button>
+
+<button
+    id="next-shin-grammar-button"
+    onclick="nextShinKanzenGrammar()">
+    次の文法
+</button>
+
+    <hr>
+
+    <button onclick="startShinKanzenGrammarQuiz()">
+        練習を始める
+    </button>
+
+    <button onclick="showShinKanzenGrammarChapters()">
+        Chapter一覧に戻る
+    </button>
+
+</section>
+    <!-- 新完全マスター Study Screen -->
+<section id="shin-kanzen-study-screen" hidden>
+
+    <h2 id="shin-study-chapter-title">
+        新完全マスター N1
+    </h2>
+
+    <h3>単語学習</h3>
+
+    <p id="shin-study-word-number">単語 1 / 10</p>
+
+    <div class="vocabulary-card">
+
+        <h2 id="shin-study-word"></h2>
+
+        <p>
+            読み方：
+            <span id="shin-study-reading"></span>
+        </p>
+
+        <p>
+            မြန်မာအဓိပ္ပာယ်：
+            <span id="shin-study-meaning"></span>
+        </p>
+
+        <p>
+            解説：
+            <span id="shin-study-explanation"></span>
+        </p>
+
+    </div>
+
+    <button
+        id="shin-previous-word-button"
+        onclick="previousShinKanzenWord()">
+        前の単語
+    </button>
+
+    <button
+        id="shin-next-word-button"
+        onclick="nextShinKanzenWord()">
+        次の単語
+    </button>
+
+    <hr>
+
+    <button onclick="startShinKanzenQuiz()">
+        練習を始める
+    </button>
+
+    <button onclick="showShinKanzenChapters()">
+        Chapter一覧に戻る
+    </button>
+
+</section>
+<!-- Vocabulary Study Screen -->
+<section id="vocabulary-study-screen" hidden>
+
+    <h2 id="study-chapter-title">Vocabulary Chapter 1</h2>
+
+    <h3>単語学習</h3>
+
+    <p id="study-word-number">単語 1 / 10</p>
+
+    <div id="vocabulary-card">
+
+        <h2 id="study-word"></h2>
+
+        <p>
+            **読み方：**
+            <span id="study-reading"></span>
+        </p>
+
+        <p>
+            **မြန်မာအဓိပ္ပာယ်：**
+            <span id="study-meaning"></span>
+        </p>
+
+        <p>
+            **解説：**
+            <span id="study-explanation"></span>
+        </p>
+
+    </div>
+
+    <button id="previous-word-button" onclick="previousStudyWord()">
+        前の単語
+    </button>
+
+    <button id="next-word-button" onclick="nextStudyWord()">
+        次の単語
+    </button>
+
+    <hr>
+
+    <button onclick="startQuizAfterStudy()">
+        練習を始める
+    </button>
+
+    <button onclick="backToVocabularyChapters()">
+        Chapter一覧に戻る
+    </button>
+
+</section>
+
+<section id="review-screen" hidden>
+    <h2>間違えた問題</h2>
+    <div id="review-list"></div>
+    <button id="clear-review-button" onclick="clearReview()">
+    間違えた問題を削除
+</button>
+
+    <button onclick="backToCategories()">
+        カテゴリー選択に戻る
+    </button>
+</section>
+
+
+    <section id="quiz" hidden>
+        <h2 id="category-title"></h2>
+
+        <p id="question-number"></p>
+
+        <h3 id="question-text"></h3>
+
+        <div id="choices"></div>
+
+        <p id="feedback"></p>
+
+        <button id="next-button" onclick="nextQuestion()" hidden>
+            次の問題
+        </button>
+        <button
+    id="exit-button"
+    onclick="exitQuiz()">
+    途中で終了
+</button>
+
+<div id="result" hidden>
+    <h2>テスト結果</h2>
+
+    <p id="result-score"></p>
+
+    <p id="result-percent"></p>
+
+    <button onclick="retryQuiz()">
+        もう一度挑戦
+    </button>
+
+    <button onclick="backToCategories()">
+        カテゴリー選択に戻る
+    </button>
+</div>
+
+    </section>
+
+    <p id="message">カテゴリーを選んでください。</p>
+</main>
+
+
+    <script src="script.js"></script>
+
+<script>
+if ("serviceWorker" in navigator) {
+    window.addEventListener("load", () => {
+        navigator.serviceWorker
+            .register("./service-worker.js")
+            .then((registration) => {
+                console.log("Service Worker registered:", registration.scope);
+            })
+            .catch((error) => {
+                console.error("Service Worker registration failed:", error);
+            });
+    });
+}
+</script>
+
+</body>
+</html>

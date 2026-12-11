@@ -1,0 +1,362 @@
+[
+  {
+    "id": 1,
+    "category": "grammar",
+    "type": "文法",
+    "question": "彼は周囲の反対を（　）、自分の信念を貫いた。",
+    "choices": [
+      "ものともせず",
+      "ものなら",
+      "ことから",
+      "ばかりに"
+    ],
+    "answer": 0,
+    "word": "ものともせず",
+    "reading": "",
+    "meaning_my": "ကန့်ကွက်မှုကို ဂရုမစိုက်ဘဲ",
+    "explanation": "「～をものともせず」は、困難や反対を気にしないで行動する意味。",
+    "source": "Original practice question (not an official JLPT past question)"
+  },
+  {
+    "id": 2,
+    "category": "grammar",
+    "type": "文法",
+    "question": "この薬は、医師の指示に（　）服用してください。",
+    "choices": [
+      "反して",
+      "したがって",
+      "かかわらず",
+      "もとに"
+    ],
+    "answer": 1,
+    "word": "したがって",
+    "reading": "",
+    "meaning_my": "ဆရာဝန်၏ ညွှန်ကြားချက်အတိုင်း",
+    "explanation": "「～にしたがって」は、指示や規則に従う意味。",
+    "source": "Original practice question (not an official JLPT past question)"
+  },
+  {
+    "id": 3,
+    "category": "grammar",
+    "type": "文法",
+    "question": "彼は忙しい（　）、毎日欠かさず運動している。",
+    "choices": [
+      "ところを",
+      "あげく",
+      "ながらも",
+      "ばかりに"
+    ],
+    "answer": 2,
+    "word": "ながらも",
+    "reading": "",
+    "meaning_my": "အလုပ်များနေသော်လည်း",
+    "explanation": "「～ながらも」は逆接を表す。",
+    "source": "Original practice question (not an official JLPT past question)"
+  },
+  {
+    "id": 4,
+    "category": "grammar",
+    "type": "文法",
+    "question": "十分に確認しなかった（　）、書類に誤りが見つかった。",
+    "choices": [
+      "に先立って",
+      "ものの",
+      "にしては",
+      "ばかりに"
+    ],
+    "answer": 3,
+    "word": "ばかりに",
+    "reading": "",
+    "meaning_my": "သေချာမစစ်ဆေးခဲ့တဲ့အတွက်",
+    "explanation": "「～ばかりに」は、それが原因で悪い結果になった意味。",
+    "source": "Original practice question (not an official JLPT past question)"
+  },
+  {
+    "id": 5,
+    "category": "grammar",
+    "type": "文法",
+    "question": "彼女は一度決めたことは最後までやり抜く（　）。",
+    "choices": [
+      "きらいがある",
+      "までだ",
+      "にすぎない",
+      "どころではない"
+    ],
+    "answer": 0,
+    "word": "きらいがある",
+    "reading": "",
+    "meaning_my": "အဲဒီလို လုပ်တတ်တဲ့ သဘောရှိသည်",
+    "explanation": "「～きらいがある」は、好ましくない傾向がある意味。",
+    "source": "Original practice question (not an official JLPT past question)"
+  },
+  {
+    "id": 6,
+    "category": "grammar",
+    "type": "文法",
+    "question": "説明を聞いた（　）、まだ納得できない点が残っている。",
+    "choices": [
+      "にしては",
+      "とはいえ",
+      "どころか",
+      "に先駆けて"
+    ],
+    "answer": 1,
+    "word": "とはいえ",
+    "reading": "",
+    "meaning_my": "ရှင်းပြချက်ကို နားထောင်ခဲ့ပေမဲ့",
+    "explanation": "「～とはいえ」は、前の内容を認めつつ異なる内容を述べる。",
+    "source": "Original practice question (not an official JLPT past question)"
+  },
+  {
+    "id": 7,
+    "category": "grammar",
+    "type": "文法",
+    "question": "彼は専門家（　）、この分野について知らないこともある。",
+    "choices": [
+      "を問わず",
+      "にかかわらず",
+      "といえども",
+      "に沿って"
+    ],
+    "answer": 2,
+    "word": "といえども",
+    "reading": "",
+    "meaning_my": "ကျွမ်းကျင်သူဖြစ်သော်လည်း",
+    "explanation": "「～といえども」は、例外があることを示す。",
+    "source": "Original practice question (not an official JLPT past question)"
+  },
+  {
+    "id": 8,
+    "category": "grammar",
+    "type": "文法",
+    "question": "今回の失敗を教訓（　）、次の計画を立て直そう。",
+    "choices": [
+      "をめぐって",
+      "にして",
+      "において",
+      "として"
+    ],
+    "answer": 3,
+    "word": "として",
+    "reading": "",
+    "meaning_my": "သင်ခန်းစာအဖြစ်",
+    "explanation": "「～を教訓として」は、経験を今後に生かす意味。",
+    "source": "Original practice question (not an official JLPT past question)"
+  },
+  {
+    "id": 9,
+    "category": "grammar",
+    "type": "文法",
+    "question": "彼は謝る（　）、自分の正しさを主張し続けた。",
+    "choices": [
+      "どころか",
+      "あまり",
+      "末に",
+      "につれて"
+    ],
+    "answer": 0,
+    "word": "どころか",
+    "reading": "",
+    "meaning_my": "တောင်းပန်မည့်အစား",
+    "explanation": "「～どころか」は、予想と反対の内容を表す。",
+    "source": "Original practice question (not an official JLPT past question)"
+  },
+  {
+    "id": 10,
+    "category": "grammar",
+    "type": "文法",
+    "question": "この地域では、年齢（　）誰でも参加できる。",
+    "choices": [
+      "に限って",
+      "を問わず",
+      "に反して",
+      "に応じて"
+    ],
+    "answer": 1,
+    "word": "を問わず",
+    "reading": "",
+    "meaning_my": "အသက်အရွယ်မရွေး",
+    "explanation": "「～を問わず」は、条件に関係なくという意味。",
+    "source": "Original practice question (not an official JLPT past question)"
+  },
+  {
+    "id": 11,
+    "category": "grammar",
+    "type": "文法",
+    "question": "彼は何度失敗しよう（　）、決してあきらめなかった。",
+    "choices": [
+      "にもまして",
+      "ものの",
+      "とも",
+      "とあって"
+    ],
+    "answer": 2,
+    "word": "とも",
+    "reading": "",
+    "meaning_my": "ဘယ်နှစ်ကြိမ်ပဲ ကျရှုံးပါစေ",
+    "explanation": "「たとえ～ようとも」は、どんな条件でも結果が変わらない意味。",
+    "source": "Original practice question (not an official JLPT past question)"
+  },
+  {
+    "id": 12,
+    "category": "grammar",
+    "type": "文法",
+    "question": "景気の回復に（　）、求人も増えてきた。",
+    "choices": [
+      "かかわらず",
+      "反して",
+      "先立って",
+      "伴って"
+    ],
+    "answer": 3,
+    "word": "伴って",
+    "reading": "",
+    "meaning_my": "စီးပွားရေး ပြန်ကောင်းလာတာနဲ့အမျှ",
+    "explanation": "「～に伴って」は、ある変化と同時に別の変化が起こる意味。",
+    "source": "Original practice question (not an official JLPT past question)"
+  },
+  {
+    "id": 13,
+    "category": "grammar",
+    "type": "文法",
+    "question": "この仕事は経験の有無（　）、応募できます。",
+    "choices": [
+      "にかかわらず",
+      "に応じて",
+      "を皮切りに",
+      "に先立ち"
+    ],
+    "answer": 0,
+    "word": "にかかわらず",
+    "reading": "",
+    "meaning_my": "အတွေ့အကြုံ ရှိမရှိ မသက်ဆိုင်ဘဲ",
+    "explanation": "「～にかかわらず」は、条件に関係なくという意味。",
+    "source": "Original practice question (not an official JLPT past question)"
+  },
+  {
+    "id": 14,
+    "category": "grammar",
+    "type": "文法",
+    "question": "彼は疲れていたが、疲れている（　）見せなかった。",
+    "choices": [
+      "ばかりか",
+      "そぶりすら",
+      "あげく",
+      "かたわら"
+    ],
+    "answer": 1,
+    "word": "そぶりすら",
+    "reading": "",
+    "meaning_my": "ပင်ပန်းနေတဲ့ အမူအရာတောင်",
+    "explanation": "「～そぶりすら見せない」は、その様子を少しも表さない意味。",
+    "source": "Original practice question (not an official JLPT past question)"
+  },
+  {
+    "id": 15,
+    "category": "grammar",
+    "type": "文法",
+    "question": "会議の開始（　）、資料を全員に配っておいてください。",
+    "choices": [
+      "にかけて",
+      "に反して",
+      "に先立って",
+      "にとって"
+    ],
+    "answer": 2,
+    "word": "に先立って",
+    "reading": "",
+    "meaning_my": "အစည်းအဝေး မစတင်မီ",
+    "explanation": "「～に先立って」は、ある出来事の前に準備する意味。",
+    "source": "Original practice question (not an official JLPT past question)"
+  },
+  {
+    "id": 16,
+    "category": "grammar",
+    "type": "文法",
+    "question": "彼女は料理が得意な（　）、盛り付けにも工夫を凝らしている。",
+    "choices": [
+      "にしては",
+      "ものなら",
+      "末に",
+      "だけあって"
+    ],
+    "answer": 3,
+    "word": "だけあって",
+    "reading": "",
+    "meaning_my": "ကျွမ်းကျင်သူဖြစ်တဲ့အတွက်",
+    "explanation": "「～だけあって」は、期待にふさわしい結果を表す。",
+    "source": "Original practice question (not an official JLPT past question)"
+  },
+  {
+    "id": 17,
+    "category": "grammar",
+    "type": "文法",
+    "question": "いくら説明した（　）、彼は理解しようとしなかった。",
+    "choices": [
+      "ところで",
+      "ものの",
+      "ばかりに",
+      "につれて"
+    ],
+    "answer": 0,
+    "word": "ところで",
+    "reading": "",
+    "meaning_my": "ဘယ်လောက်ပဲ ရှင်းပြပါစေ",
+    "explanation": "「いくら～たところで」は、そうしても結果が変わらない意味。",
+    "source": "Original practice question (not an official JLPT past question)"
+  },
+  {
+    "id": 18,
+    "category": "grammar",
+    "type": "文法",
+    "question": "この制度は、利用者の意見を（　）見直された。",
+    "choices": [
+      "問わず",
+      "踏まえて",
+      "ものともせず",
+      "皮切りに"
+    ],
+    "answer": 1,
+    "word": "踏まえて",
+    "reading": "",
+    "meaning_my": "အသုံးပြုသူများ၏ အမြင်ကို ထည့်သွင်းစဉ်းစားပြီး",
+    "explanation": "「～を踏まえて」は、情報や意見を考慮してという意味。",
+    "source": "Original practice question (not an official JLPT past question)"
+  },
+  {
+    "id": 19,
+    "category": "grammar",
+    "type": "文法",
+    "question": "彼は責任者（　）、最後まで現場に残った。",
+    "choices": [
+      "を問わず",
+      "に反して",
+      "として",
+      "に伴って"
+    ],
+    "answer": 2,
+    "word": "として",
+    "reading": "",
+    "meaning_my": "တာဝန်ရှိသူအနေနဲ့",
+    "explanation": "「～として」は、資格・立場・役割を表す。",
+    "source": "Original practice question (not an official JLPT past question)"
+  },
+  {
+    "id": 20,
+    "category": "grammar",
+    "type": "文法",
+    "question": "十分な準備をした（　）、本番では緊張してしまった。",
+    "choices": [
+      "に先立って",
+      "にしたがって",
+      "を問わず",
+      "にもかかわらず"
+    ],
+    "answer": 3,
+    "word": "にもかかわらず",
+    "reading": "",
+    "meaning_my": "လုံလောက်အောင် ပြင်ဆင်ခဲ့သော်လည်း",
+    "explanation": "「～にもかかわらず」は、予想に反する結果を表す。",
+    "source": "Original practice question (not an official JLPT past question)"
+  }
+]

@@ -1,0 +1,749 @@
+/* =========================================
+   JLPT N1 Practice - Soft & Friendly Pastel
+   Replace the whole contents of style.css
+   ========================================= */
+
+:root {
+    --bg: #fff9fc;
+    --surface: #ffffff;
+    --surface-soft: #fff3f7;
+    --lavender: #eee8fb;
+    --lavender-strong: #9b86cf;
+    --pink: #f5bfd2;
+    --pink-strong: #d978a0;
+    --mint: #e3f3eb;
+    --mint-strong: #6da98b;
+    --peach: #ffeadf;
+    --cream: #fff5d9;
+    --text: #514b5b;
+    --muted: #8c8493;
+    --border: #eee5ef;
+    --shadow: 0 8px 24px rgba(112, 83, 119, 0.08);
+    --radius: 20px;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+[hidden] {
+    display: none !important;
+}
+
+body {
+    min-height: 100vh;
+    padding: 24px;
+    font-family: "Noto Sans JP", "Yu Gothic", Meiryo, Arial, sans-serif;
+    color: var(--text);
+    background:
+        radial-gradient(circle at 8% 8%, #fce8f0 0, transparent 25%),
+        radial-gradient(circle at 92% 18%, #e9e4fb 0, transparent 25%),
+        var(--bg);
+    line-height: 1.7;
+}
+
+header {
+    max-width: 1000px;
+    margin: 0 auto 30px;
+    padding: 30px 20px;
+    text-align: center;
+    color: var(--text);
+    background: linear-gradient(135deg, #f7dce8, #e9e3fa 55%, #e1f1e8);
+    border: 1px solid rgba(255,255,255,.8);
+    border-radius: 28px;
+    box-shadow: var(--shadow);
+}
+
+header h1 {
+    font-size: clamp(38px, 6vw, 54px);
+    line-height: 1.2;
+    letter-spacing: .08em;
+    color: #77648f;
+    margin-bottom: 5px;
+}
+
+header p {
+    color: #776f80;
+    font-size: 15px;
+    letter-spacing: .04em;
+}
+
+main {
+    width: 100%;
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 0 8px 40px;
+}
+
+main > h2,
+section > h2 {
+    text-align: center;
+    font-size: clamp(20px, 3vw, 25px);
+    margin: 12px 0 22px;
+    color: #655875;
+}
+
+main > h2 {
+    margin-bottom: 24px;
+}
+
+main > p,
+section > p {
+    color: var(--muted);
+    text-align: center;
+    margin: 8px 0 18px;
+}
+
+/* Buttons - shared style */
+button {
+    font-family: inherit;
+    font-weight: 600;
+    border: 1px solid transparent;
+    border-radius: 14px;
+    padding: 12px 18px;
+    color: #655875;
+    background: var(--lavender);
+    cursor: pointer;
+    transition: transform .18s ease, box-shadow .18s ease, background .18s ease;
+}
+
+button:hover:not(:disabled) {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 14px rgba(112, 83, 119, .12);
+}
+
+button:active:not(:disabled) {
+    transform: translateY(0);
+}
+
+button:disabled {
+    opacity: .5;
+    cursor: not-allowed;
+    transform: none;
+    box-shadow: none;
+}
+
+/* Home category cards */
+.categories {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+    max-width: 760px;
+    margin: 0 auto;
+}
+
+.categories button {
+    min-height: 112px;
+    padding: 22px 14px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    color: #756486;
+    font-size: 19px;
+}
+
+.categories button:nth-child(1) { background: #fff1f5; border-color: #f7dce7; }
+.categories button:nth-child(2) { background: #f1edfc; border-color: #e3daf7; }
+.categories button:nth-child(3) { background: #edf7f1; border-color: #d9eee1; }
+.categories button:nth-child(4) { background: #fff3e9; border-color: #f7e2d2; }
+.categories button:nth-child(5) { background: #fff7df; border-color: #f4e9c5; }
+
+#review-button {
+    grid-column: 1 / -1;
+    min-height: 58px;
+    margin-top: 4px;
+    color: #9b6480;
+    background: #fceaf1;
+    border: 1px solid #f3d5e2;
+    font-size: 16px;
+}
+
+/* Main content panels */
+#chapter-screen,
+#shin-kanzen-chapter-screen,
+#shin-kanzen-study-screen,
+#vocabulary-study-screen,
+#review-screen,
+#quiz {
+    max-width: 760px;
+    margin: 24px auto;
+    padding: clamp(20px, 4vw, 32px);
+    background: rgba(255,255,255,.94);
+    border: 1px solid var(--border);
+    border-radius: 24px;
+    box-shadow: var(--shadow);
+}
+
+/* Chapter selection */
+.chapter-list {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 13px;
+    max-width: 680px;
+    margin: 22px auto;
+}
+
+.chapter-list > button {
+    min-height: 88px;
+    padding: 16px 12px;
+    color: #756486;
+    background: #f5f1fc;
+    border: 1px solid #e8def6;
+    border-radius: 16px;
+    line-height: 1.6;
+}
+
+.chapter-list > button:nth-child(4n + 2) {
+    background: #fff0f5;
+    border-color: #f5dce6;
+}
+
+.chapter-list > button:nth-child(4n + 3) {
+    background: #edf7f1;
+    border-color: #dceee3;
+}
+
+.chapter-list > button:nth-child(4n) {
+    background: #fff5e9;
+    border-color: #f4e4d4;
+}
+
+.chapter-list button strong {
+    display: block;
+    font-size: 17px;
+}
+
+.chapter-list button small {
+    display: block;
+    color: var(--muted);
+    font-size: 12px;
+}
+
+.progress-container {
+    width: 100%;
+    height: 9px;
+    margin-top: 9px;
+    overflow: hidden;
+    background: #eee9f2;
+    border-radius: 20px;
+}
+
+.progress-bar {
+    height: 100%;
+    background: linear-gradient(90deg, #e9aeca, #a99ad9);
+    border-radius: inherit;
+    transition: width .3s ease;
+}
+
+/* Nested chapter reset button */
+.chapter-list button button {
+    min-height: 0;
+    width: auto;
+    margin-top: 7px;
+    padding: 4px 9px;
+    color: #a45e72;
+    background: #ffe4e9;
+    border: 0;
+    border-radius: 8px;
+    font-size: 11px;
+}
+
+/* Study screens */
+#vocabulary-study-screen,
+#shin-kanzen-study-screen {
+    text-align: center;
+}
+
+#vocabulary-study-screen h3,
+#shin-kanzen-study-screen h3 {
+    margin: 12px 0 16px;
+    color: #9279b6;
+    font-size: 21px;
+}
+
+#study-word-number,
+#shin-study-word-number {
+    display: inline-block;
+    margin: 6px 0 12px;
+    padding: 6px 14px;
+    color: #806b9c;
+    background: #f1ecfa;
+    border-radius: 30px;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+#vocabulary-card,
+.vocabulary-card {
+    margin: 18px 0;
+    padding: clamp(20px, 4vw, 30px);
+    text-align: left;
+    background: linear-gradient(135deg, #fff4f7, #f5f1fc 60%, #eff8f2);
+    border: 1px solid #eee1f0;
+    border-radius: 22px;
+}
+
+#study-word,
+#shin-study-word {
+    margin-bottom: 20px;
+    text-align: center;
+    color: #8069a5;
+    font-size: clamp(28px, 5vw, 36px);
+    line-height: 1.4;
+}
+
+#vocabulary-card p,
+.vocabulary-card p {
+    margin: 12px 0;
+    font-size: 16px;
+    line-height: 1.9;
+    overflow-wrap: anywhere;
+}
+
+#study-reading,
+#shin-study-reading {
+    color: #756486;
+    font-size: 18px;
+}
+
+#study-meaning,
+#shin-study-meaning {
+    color: #548c70;
+    font-weight: 700;
+    font-size: 18px;
+}
+
+#study-explanation,
+#shin-study-explanation {
+    color: #686171;
+}
+
+/* Study navigation and action buttons */
+#vocabulary-study-screen button,
+#shin-kanzen-study-screen button {
+    margin: 6px 4px;
+    padding: 12px 18px;
+    color: #fff;
+    background: #a895cf;
+    border: 0;
+    border-radius: 12px;
+    font-size: 15px;
+}
+
+#vocabulary-study-screen button:hover:not(:disabled),
+#shin-kanzen-study-screen button:hover:not(:disabled) {
+    background: #907bbd;
+}
+
+#vocabulary-study-screen button:disabled,
+#shin-kanzen-study-screen button:disabled {
+    color: #8e8796;
+    background: #eeeaf2;
+}
+
+#vocabulary-study-screen hr,
+#shin-kanzen-study-screen hr {
+    margin: 22px 0;
+    border: 0;
+    border-top: 1px solid var(--border);
+}
+
+/* Quiz screen */
+#quiz {
+    max-width: 760px;
+}
+
+#category-title {
+    margin-bottom: 18px;
+    text-align: center;
+    color: #9279b6;
+    font-size: 22px;
+}
+
+#question-number {
+    display: inline-block;
+    margin-bottom: 12px;
+    padding: 7px 14px;
+    color: #806b9c;
+    background: #f1ecfa;
+    border-radius: 30px;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+#question-text {
+    margin: 16px 0 22px;
+    color: #514b5b;
+    font-size: clamp(18px, 3vw, 22px);
+    font-weight: 700;
+    line-height: 1.9;
+}
+
+#choices {
+    margin-top: 18px;
+}
+
+.choice-button {
+    display: block;
+    width: 100%;
+    margin: 11px 0;
+    padding: 15px 18px;
+    text-align: left;
+    color: #62596c;
+    background: #fbf9fd;
+    border: 1px solid #e9e2ef;
+    border-radius: 14px;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+.choice-button:hover:not(:disabled) {
+    color: #75618f;
+    background: #f2edfa;
+    border-color: #cfc1e8;
+}
+
+.choice-button:disabled {
+    background: #f4f1f5;
+}
+
+/* Answer feedback */
+#feedback {
+    margin-top: 20px;
+    padding: 16px 18px;
+    white-space: pre-line;
+    color: #5e7869;
+    background: #eff8f2;
+    border-left: 4px solid #91c3a6;
+    border-radius: 12px;
+    font-size: 15px;
+    line-height: 1.9;
+}
+
+/* Quiz action buttons */
+#next-button,
+#result button,
+#review-screen button,
+#chapter-screen > button,
+#shin-kanzen-chapter-screen > button {
+    margin: 14px 6px 0 0;
+    padding: 13px 20px;
+    color: #fff;
+    background: #a895cf;
+    border: 0;
+    border-radius: 12px;
+    font-size: 15px;
+}
+
+#next-button {
+    width: 100%;
+    margin-top: 20px;
+}
+
+#next-button:hover,
+#result button:hover,
+#review-screen button:hover,
+#chapter-screen > button:hover,
+#shin-kanzen-chapter-screen > button:hover {
+    background: #907bbd;
+}
+
+/* Exit quiz */
+#exit-button {
+    margin-top: 16px;
+    padding: 9px 14px;
+    color: #a45e72;
+    background: #ffe9ed;
+    border: 1px solid #f6d3dc;
+    border-radius: 10px;
+    font-size: 13px;
+}
+
+/* Result */
+#result {
+    margin-top: 22px;
+    padding: 28px 20px;
+    text-align: center;
+    background: linear-gradient(135deg, #f3effc, #fff0f5);
+    border: 1px solid #e9dff1;
+    border-radius: 20px;
+}
+
+#result h2 {
+    margin-bottom: 18px;
+    color: #8069a5;
+    font-size: 26px;
+}
+
+#result-score {
+    margin: 16px 0;
+    color: #514b5b;
+    font-size: 22px;
+    font-weight: 700;
+}
+
+#result-percent {
+    margin: 16px 0;
+    color: #d47fa2;
+    font-size: 36px;
+    font-weight: 800;
+}
+
+#result button:last-child {
+    color: #71697a;
+    background: #eeeaf2;
+}
+
+/* Review screen */
+#review-screen h2 {
+    color: #9279b6;
+    margin-bottom: 20px;
+}
+
+#review-list > div {
+    margin: 14px 0;
+    padding: 17px;
+    background: #fff6f8;
+    border: 1px solid #f2e1e8;
+    border-radius: 14px;
+    line-height: 1.9;
+}
+
+#review-list h3 {
+    margin-bottom: 9px;
+    color: #a36e8b;
+}
+
+#clear-review-button {
+    background: #e8a6b8 !important;
+}
+
+#message {
+    margin: 24px auto 0;
+    text-align: center;
+    color: var(--muted);
+    font-size: 14px;
+}
+
+/* Focus accessibility */
+button:focus-visible {
+    outline: 3px solid #c9b8e8;
+    outline-offset: 3px;
+}
+
+/* Responsive layout */
+@media (max-width: 600px) {
+    body {
+        padding: 14px;
+    }
+
+    header {
+        margin-bottom: 22px;
+        padding: 24px 14px;
+        border-radius: 22px;
+    }
+
+    main {
+        padding: 0 2px 28px;
+    }
+
+    .categories {
+        gap: 11px;
+    }
+
+    .categories button {
+        min-height: 94px;
+        padding: 16px 8px;
+        font-size: 16px;
+    }
+
+    .chapter-list {
+        gap: 10px;
+    }
+
+    .chapter-list > button {
+        min-height: 82px;
+        padding: 12px 8px;
+        font-size: 14px;
+    }
+
+    #chapter-screen,
+    #shin-kanzen-chapter-screen,
+    #shin-kanzen-study-screen,
+    #vocabulary-study-screen,
+    #review-screen,
+    #quiz {
+        padding: 18px 14px;
+        border-radius: 19px;
+    }
+
+    #vocabulary-card,
+    .vocabulary-card {
+        padding: 19px 15px;
+    }
+
+    #vocabulary-card p,
+    .vocabulary-card p {
+        font-size: 15px;
+    }
+
+    #study-meaning,
+    #shin-study-meaning {
+        font-size: 16px;
+    }
+
+    #result button {
+        width: 100%;
+        margin: 8px 0;
+    }
+}
+
+@media (max-width: 360px) {
+    .categories {
+        grid-template-columns: 1fr;
+    }
+
+    .chapter-list {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* =========================
+   Mobile Responsive Design
+========================= */
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    width: 100%;
+    overflow-x: hidden;
+}
+
+body {
+    margin: 0;
+    padding: 16px;
+    width: 100%;
+    min-height: 100vh;
+}
+
+main {
+    width: 100%;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+button {
+    min-height: 48px;
+    max-width: 100%;
+    cursor: pointer;
+    touch-action: manipulation;
+}
+
+.categories {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+}
+
+.categories button {
+    width: 100%;
+    min-height: 75px;
+    padding: 12px;
+    white-space: normal;
+    overflow-wrap: anywhere;
+}
+
+#choices {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+#choices button {
+    width: 100%;
+    min-height: 55px;
+    text-align: left;
+    white-space: normal;
+}
+
+.vocabulary-card,
+#vocabulary-card {
+    width: 100%;
+    overflow-wrap: anywhere;
+}
+
+@media (max-width: 600px) {
+    body {
+        padding: 12px;
+    }
+
+    header {
+        padding: 20px 10px;
+    }
+
+    h1 {
+        font-size: 30px;
+    }
+
+    h2 {
+        font-size: 21px;
+    }
+
+    h3 {
+        font-size: 18px;
+    }
+
+    .categories {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+
+    .categories button {
+        min-height: 60px;
+        font-size: 16px;
+    }
+
+    button {
+        font-size: 15px;
+        padding: 12px 16px;
+    }
+
+    .study-buttons {
+        display: flex;
+        gap: 10px;
+    }
+
+    .study-buttons button {
+        flex: 1;
+    }
+
+    #quiz,
+    #result,
+    #review-screen,
+    #vocabulary-study-screen,
+    #shin-kanzen-study-screen {
+        width: 100%;
+    }
+
+    #question-text {
+        font-size: 19px;
+        line-height: 1.7;
+        overflow-wrap: anywhere;
+    }
+}
+section > button:first-child {
+    display: block;
+    margin-bottom: 15px;
+    padding: 10px 20px;
+    font-size: 16px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+#feedback {
+    white-space: pre-line;
+}

@@ -1,0 +1,24 @@
+
+{
+  "name": "JLPT N1 Practice",
+  "short_name": "N1 Practice",
+  "description": "JLPT N1 Vocabulary and Grammar Practice",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#fff8f5",
+  "theme_color": "#f8dce5",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "images/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "images/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

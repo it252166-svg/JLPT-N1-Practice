@@ -1,0 +1,1802 @@
+[
+  {
+    "id": 1,
+    "category": "vocabulary",
+    "type": "文脈規定",
+    "question": "計画の実行を（　）するため、担当者を増やした。",
+    "choices": [
+      "延期",
+      "促進",
+      "抑制",
+      "中断"
+    ],
+    "answer": 1,
+    "word": "促進",
+    "reading": "そくしん",
+    "meaning_my": "တိုးတက်မြန်ဆန်အောင် အားပေးခြင်း",
+    "explanation": "物事が進むように、勢いを加えること。",
+    "source": "Original practice question (not an official JLPT past question)"
+  },
+  {
+    "id": 2,
+    "category": "vocabulary",
+    "type": "文脈規定",
+    "question": "この地域では、人口の減少が（　）。",
+    "choices": [
+      "わずか",
+      "平凡",
+      "著しい",
+      "緩やか"
+    ],
+    "answer": 2,
+    "word": "著しい",
+    "reading": "いちじるしい",
+    "meaning_my": "သိသိသာသာ / အလွန်ထင်ရှားသော",
+    "explanation": "程度や変化が非常に大きい様子。",
+    "source": "Original practice question (not an official JLPT past question)"
+  },
+  {
+    "id": 3,
+    "category": "vocabulary",
+    "type": "文脈規定",
+    "question": "健康を（　）するには、規則正しい生活が大切だ。",
+    "choices": [
+      "破棄",
+      "縮小",
+      "回避",
+      "維持"
+    ],
+    "answer": 3,
+    "word": "維持",
+    "reading": "いじ",
+    "meaning_my": "ထိန်းသိမ်းထားခြင်း",
+    "explanation": "ある状態や水準をそのまま保つこと。",
+    "source": "Original practice question (not an official JLPT past question)"
+  },
+  {
+    "id": 4,
+    "category": "vocabulary",
+    "type": "文脈規定",
+    "question": "その説明は、状況を考えると（　）だと思う。",
+    "choices": [
+      "妥当",
+      "過剰",
+      "曖昧",
+      "強引"
+    ],
+    "answer": 0,
+    "word": "妥当",
+    "reading": "だとう",
+    "meaning_my": "သင့်လျော်မှန်ကန်သော",
+    "explanation": "状況や基準に照らして、適切であること。",
+    "source": "Original practice question (not an official JLPT past question)"
+  },
+  {
+    "id": 5,
+    "category": "vocabulary",
+    "type": "文脈規定",
+    "question": "新しい制度を導入してから、改善の効果が（　）に表れた。",
+    "choices": [
+      "平穏",
+      "顕著",
+      "微妙",
+      "漠然"
+    ],
+    "answer": 1,
+    "word": "顕著",
+    "reading": "けんちょ",
+    "meaning_my": "သိသာထင်ရှားသော",
+    "explanation": "誰が見てもはっきり分かるほど目立つ様子。",
+    "source": "Original practice question (not an official JLPT past question)"
+  },
+  {
+    "id": 6,
+    "category": "vocabulary",
+    "type": "文脈規定",
+    "question": "専門家は、環境への悪影響を（　）している。",
+    "choices": [
+      "克服",
+      "把握",
+      "懸念",
+      "歓迎"
+    ],
+    "answer": 2,
+    "word": "懸念",
+    "reading": "けねん",
+    "meaning_my": "စိုးရိမ်ပူပန်မှု",
+    "explanation": "悪い結果になるのではないかと心配すること。",
+    "source": "Original practice question (not an official JLPT past question)"
+  },
+  {
+    "id": 7,
+    "category": "vocabulary",
+    "type": "文脈規定",
+    "question": "まず現状を正確に（　）する必要がある。",
+    "choices": [
+      "妨害",
+      "誤解",
+      "放置",
+      "把握"
+    ],
+    "answer": 3,
+    "word": "把握",
+    "reading": "はあく",
+    "meaning_my": "အခြေအနေကို တိတိကျကျ နားလည်သိရှိခြင်း",
+    "explanation": "物事の内容や状況をしっかり理解すること。",
+    "source": "Original practice question (not an official JLPT past question)"
+  },
+  {
+    "id": 8,
+    "category": "vocabulary",
+    "type": "文脈規定",
+    "question": "彼は与えられた任務を最後まで（　）した。",
+    "choices": [
+      "遂行",
+      "撤回",
+      "回避",
+      "放棄"
+    ],
+    "answer": 0,
+    "word": "遂行",
+    "reading": "すいこう",
+    "meaning_my": "တာဝန်ကို အဆုံးထိ ဆောင်ရွက်ခြင်း",
+    "explanation": "任務や仕事を最後までやり遂げること。",
+    "source": "Original practice question (not an official JLPT past question)"
+  },
+  {
+    "id": 9,
+    "category": "vocabulary",
+    "type": "文脈規定",
+    "question": "政府は交通渋滞を（　）する対策を発表した。",
+    "choices": [
+      "固定",
+      "緩和",
+      "悪化",
+      "促進"
+    ],
+    "answer": 1,
+    "word": "緩和",
+    "reading": "かんわ",
+    "meaning_my": "ပြင်းထန်မှု လျော့ပါးစေခြင်း",
+    "explanation": "厳しさや負担などを和らげること。",
+    "source": "Original practice question (not an official JLPT past question)"
+  },
+  {
+    "id": 10,
+    "category": "vocabulary",
+    "type": "文脈規定",
+    "question": "安全確認を（　）してから作業を始めてください。",
+    "choices": [
+      "妥協",
+      "放置",
+      "徹底",
+      "省略"
+    ],
+    "answer": 2,
+    "word": "徹底",
+    "reading": "てってい",
+    "meaning_my": "စေ့စပ်သေချာစွာ အပြည့်အဝ လုပ်ဆောင်ခြင်း",
+    "explanation": "中途半端にせず、隅々まで行き届かせること。",
+    "source": "Original practice question (not an official JLPT past question)"
+  },
+  {
+    "id": 11,
+    "category": "vocabulary",
+    "type": "文脈規定",
+    "question": "事前に役割を決めておけば、会議が（　）に進む。",
+    "choices": [
+      "唐突",
+      "深刻",
+      "複雑",
+      "円滑"
+    ],
+    "answer": 3,
+    "word": "円滑",
+    "reading": "えんかつ",
+    "meaning_my": "ချောမွေ့ပြေပြစ်သော",
+    "explanation": "物事が滞らず、滑らかに進む様子。",
+    "source": "Original practice question (not an official JLPT past question)"
+  },
+  {
+    "id": 12,
+    "category": "vocabulary",
+    "type": "文脈規定",
+    "question": "この文章は内容が（　）的で、具体例が少ない。",
+    "choices": [
+      "抽象",
+      "具体",
+      "現実",
+      "直接"
+    ],
+    "answer": 0,
+    "word": "抽象",
+    "reading": "ちゅうしょう",
+    "meaning_my": "စိတ္တဇဆန်သော / အထွေထွေသဘော",
+    "explanation": "個々の事例から共通する性質を取り出して表すこと。",
+    "source": "Original practice question (not an official JLPT past question)"
+  },
+  {
+    "id": 13,
+    "category": "vocabulary",
+    "type": "文脈規定",
+    "question": "予想外の事態にも（　）に対応できる人が求められる。",
+    "choices": [
+      "厳格",
+      "柔軟",
+      "頑固",
+      "一律"
+    ],
+    "answer": 1,
+    "word": "柔軟",
+    "reading": "じゅうなん",
+    "meaning_my": "ပြောင်းလွယ်ပြင်လွယ်ရှိသော",
+    "explanation": "状況に応じて適切に変えられる様子。",
+    "source": "Original practice question (not an official JLPT past question)"
+  },
+  {
+    "id": 14,
+    "category": "vocabulary",
+    "type": "文脈規定",
+    "question": "調査には（　）な時間と費用がかかった。",
+    "choices": [
+      "簡潔",
+      "平凡",
+      "膨大",
+      "僅少"
+    ],
+    "answer": 2,
+    "word": "膨大",
+    "reading": "ぼうだい",
+    "meaning_my": "အလွန်များပြားသော",
+    "explanation": "数量や規模が非常に大きいこと。",
+    "source": "Original practice question (not an official JLPT past question)"
+  },
+  {
+    "id": 15,
+    "category": "vocabulary",
+    "type": "用法",
+    "question": "失敗した原因を（　）ことが、次の成功につながる。",
+    "choices": [
+      "見逃す",
+      "見込む",
+      "見渡す",
+      "顧みる"
+    ],
+    "answer": 3,
+    "word": "顧みる",
+    "reading": "かえりみる",
+    "meaning_my": "ပြန်လည်သုံးသပ်စဉ်းစားခြင်း",
+    "explanation": "過去のことや自分の行動を振り返って考えること。",
+    "source": "Original practice question (not an official JLPT past question)"
+  },
+  {
+    "id": 16,
+    "category": "vocabulary",
+    "type": "用法",
+    "question": "過去のデータを（　）て、新しい方針を決めた。",
+    "choices": [
+      "踏まえ",
+      "避け",
+      "疑い",
+      "崩し"
+    ],
+    "answer": 0,
+    "word": "踏まえる",
+    "reading": "ふまえる",
+    "meaning_my": "အခြေခံထည့်သွင်းစဉ်းစားခြင်း",
+    "explanation": "ある事実や経験を判断の基礎にすること。",
+    "source": "Original practice question (not an official JLPT past question)"
+  },
+  {
+    "id": 17,
+    "category": "vocabulary",
+    "type": "用法",
+    "question": "先生は学生に早めの提出を（　）した。",
+    "choices": [
+      "免",
+      "促",
+      "妨",
+      "拒"
+    ],
+    "answer": 1,
+    "word": "促す",
+    "reading": "うながす",
+    "meaning_my": "တိုက်တွန်းအားပေးသည်",
+    "explanation": "相手が行動するように働きかけること。",
+    "source": "Original practice question (not an official JLPT past question)"
+  },
+  {
+    "id": 18,
+    "category": "vocabulary",
+    "type": "用法",
+    "question": "新しい証拠が、これまでの定説を（　）した。",
+    "choices": [
+      "保",
+      "補",
+      "覆",
+      "支"
+    ],
+    "answer": 2,
+    "word": "覆す",
+    "reading": "くつがえす",
+    "meaning_my": "အယူအဆဟောင်းကို ပြောင်းပြန်လှန်ပစ်သည်",
+    "explanation": "それまで正しいとされていた考えなどを否定すること。",
+    "source": "Original practice question (not an official JLPT past question)"
+  },
+  {
+    "id": 19,
+    "category": "vocabulary",
+    "type": "用法",
+    "question": "担当者は、来月の売上を一割増と（　）んでいる。",
+    "choices": [
+      "見落",
+      "見逃",
+      "見送",
+      "見込"
+    ],
+    "answer": 3,
+    "word": "見込む",
+    "reading": "みこむ",
+    "meaning_my": "ခန့်မှန်းမျှော်မှန်းသည်",
+    "explanation": "将来の可能性や数量などを予測すること。",
+    "source": "Original practice question (not an official JLPT past question)"
+  },
+  {
+    "id": 20,
+    "category": "vocabulary",
+    "type": "用法",
+    "question": "不用意な発言が、会社の信用を（　）おそれがある。",
+    "choices": [
+      "損なう",
+      "補う",
+      "保つ",
+      "高める"
+    ],
+    "answer": 0,
+    "word": "損なう",
+    "reading": "そこなう",
+    "meaning_my": "ထိခိုက်ပျက်စီးစေသည်",
+    "explanation": "価値や状態を悪くすること。",
+    "source": "Original practice question (not an official JLPT past question)"
+  },
+  {
+    "id": 21,
+    "category": "vocabulary",
+    "type": "用法",
+    "question": "彼女は長年、医療機器の開発に（　）ってきた。",
+    "choices": [
+      "関わ",
+      "携わ",
+      "交わ",
+      "伴"
+    ],
+    "answer": 1,
+    "word": "携わる",
+    "reading": "たずさわる",
+    "meaning_my": "လုပ်ငန်းတစ်ခုတွင် ပါဝင်လုပ်ကိုင်သည်",
+    "explanation": "ある仕事や活動に関係して働くこと。",
+    "source": "Original practice question (not an official JLPT past question)"
+  },
+  {
+    "id": 22,
+    "category": "vocabulary",
+    "type": "類義語",
+    "question": "「促進」と最も意味が近いものはどれか。",
+    "choices": [
+      "規模を小さくすること",
+      "元の状態に戻すこと",
+      "進行を速めること",
+      "動きを止めること"
+    ],
+    "answer": 2,
+    "word": "促進",
+    "reading": "そくしん",
+    "meaning_my": "တိုးတက်မှုကို မြန်ဆန်စေခြင်း",
+    "explanation": "物事が進むように速めること。",
+    "source": "Original practice question (not an official JLPT past question)"
+  },
+  {
+    "id": 23,
+    "category": "vocabulary",
+    "type": "類義語",
+    "question": "「緩慢」と最も意味が近いものはどれか。",
+    "choices": [
+      "非常に正確なこと",
+      "急激に変化すること",
+      "活発に動くこと",
+      "ゆっくりしていること"
+    ],
+    "answer": 3,
+    "word": "緩慢",
+    "reading": "かんまん",
+    "meaning_my": "နှေးကွေးသော",
+    "explanation": "動きや進み方が遅いこと。",
+    "source": "Original practice question (not an official JLPT past question)"
+  },
+  {
+    "id": 24,
+    "category": "vocabulary",
+    "type": "類義語",
+    "question": "「簡潔」と最も意味が近いものはどれか。",
+    "choices": [
+      "短くまとまっていること",
+      "内容が複雑なこと",
+      "説明が不明確なこと",
+      "細部まで長く述べること"
+    ],
+    "answer": 0,
+    "word": "簡潔",
+    "reading": "かんけつ",
+    "meaning_my": "တိုတိုတုတ်တုတ် ရှင်းလင်းသော",
+    "explanation": "余分な部分がなく、要点がまとまっていること。",
+    "source": "Original practice question (not an official JLPT past question)"
+  },
+  {
+    "id": 25,
+    "category": "vocabulary",
+    "type": "類義語",
+    "question": "「著名」と最も意味が近いものはどれか。",
+    "choices": [
+      "一時的に人気がある",
+      "広く知られている",
+      "まだ知られていない",
+      "評価が低い"
+    ],
+    "answer": 1,
+    "word": "著名",
+    "reading": "ちょめい",
+    "meaning_my": "ကျော်ကြားထင်ရှားသော",
+    "explanation": "多くの人に名前や存在を知られていること。",
+    "source": "Original practice question (not an official JLPT past question)"
+  },
+  {
+    "id": 26,
+    "category": "vocabulary",
+    "type": "類義語",
+    "question": "「懸命に取り組む」と最も近い意味はどれか。",
+    "choices": [
+      "仕方なく取り組む",
+      "途中で諦める",
+      "一生懸命に取り組む",
+      "気軽に取り組む"
+    ],
+    "answer": 2,
+    "word": "懸命",
+    "reading": "けんめい",
+    "meaning_my": "အစွမ်းကုန် ကြိုးစားခြင်း",
+    "explanation": "力を尽くして真剣に物事をする様子。",
+    "source": "Original practice question (not an official JLPT past question)"
+  },
+  {
+    "id": 27,
+    "category": "vocabulary",
+    "type": "意味",
+    "question": "「適宜」の意味として最も適切なものはどれか。",
+    "choices": [
+      "必ず同じ方法で",
+      "できるだけ早く",
+      "理由もなく",
+      "状況に合わせて適切に"
+    ],
+    "answer": 3,
+    "word": "適宜",
+    "reading": "てきぎ",
+    "meaning_my": "အခြေအနေအလိုက် သင့်တော်သလို",
+    "explanation": "その場の状況に応じて、適切に判断する様子。",
+    "source": "Original practice question (not an official JLPT past question)"
+  },
+  {
+    "id": 28,
+    "category": "vocabulary",
+    "type": "意味",
+    "question": "「概略」の意味として最も適切なものはどれか。",
+    "choices": [
+      "大まかな内容",
+      "詳細な記録",
+      "誤った情報",
+      "最終的な結論だけ"
+    ],
+    "answer": 0,
+    "word": "概略",
+    "reading": "がいりゃく",
+    "meaning_my": "အကြမ်းဖျင်း အကြောင်းအရာ",
+    "explanation": "物事の大体の内容やあらまし。",
+    "source": "Original practice question (not an official JLPT past question)"
+  },
+  {
+    "id": 29,
+    "category": "vocabulary",
+    "type": "意味",
+    "question": "「計画の変更を余儀なくされた」の意味はどれか。",
+    "choices": [
+      "変更を完全に拒否した",
+      "変更せざるを得なくなった",
+      "自分から喜んで変更した",
+      "変更する必要がなくなった"
+    ],
+    "answer": 1,
+    "word": "余儀なくされる",
+    "reading": "よぎなくされる",
+    "meaning_my": "မဖြစ်မနေ ပြောင်းလဲရသည်",
+    "explanation": "ほかに方法がなく、その行動をしなければならなくなること。",
+    "source": "Original practice question (not an official JLPT past question)"
+  },
+  {
+    "id": 30,
+    "category": "vocabulary",
+    "type": "意味",
+    "question": "「一概に悪いとは言えない」の意味はどれか。",
+    "choices": [
+      "例外を認めずに",
+      "個別に分けて",
+      "全てを同じように判断して",
+      "詳しく調べてから"
+    ],
+    "answer": 2,
+    "word": "一概に",
+    "reading": "いちがいに",
+    "meaning_my": "အားလုံးကို တစ်ပုံစံတည်း ယေဘုယျမဆုံးဖြတ်နိုင်",
+    "explanation": "全てを同じように扱って判断する様子。多くは否定表現と使う。",
+    "source": "Original practice question (not an official JLPT past question)"
+  },
+  {
+    "id": 31,
+    "category": "vocabulary",
+    "type": "意味",
+    "question": "「計画はおおむね順調だ」の意味はどれか。",
+    "choices": [
+      "突然",
+      "完全に",
+      "わずかに",
+      "だいたい"
+    ],
+    "answer": 3,
+    "word": "おおむね",
+    "reading": "おおむね",
+    "meaning_my": "အကြမ်းဖျင်းအားဖြင့် / ယေဘုယျအားဖြင့်",
+    "explanation": "細かな点を除けば、だいたいその通りである様子。",
+    "source": "Original practice question (not an official JLPT past question)"
+  },
+  {
+    "id": 32,
+    "category": "vocabulary",
+    "type": "文脈規定",
+    "question": "長年の問題が、今回の調査で（　）化した。",
+    "choices": [
+      "顕在",
+      "潜在",
+      "曖昧",
+      "簡略"
+    ],
+    "answer": 0,
+    "word": "顕在",
+    "reading": "けんざい",
+    "meaning_my": "ဖုံးကွယ်နေရာမှ ပေါ်လွင်လာခြင်း",
+    "explanation": "隠れていたものが、はっきり表面に現れること。",
+    "source": "Original practice question (not an official JLPT past question)"
+  },
+  {
+    "id": 33,
+    "category": "vocabulary",
+    "type": "文脈規定",
+    "question": "この地域には、まだ（　）的な需要があると考えられる。",
+    "choices": [
+      "明白",
+      "潜在",
+      "顕著",
+      "露骨"
+    ],
+    "answer": 1,
+    "word": "潜在",
+    "reading": "せんざい",
+    "meaning_my": "မပေါ်လွင်သေးဘဲ အတွင်းတွင်ရှိနေသော",
+    "explanation": "表面には現れていないが、内部に存在していること。",
+    "source": "Original practice question (not an official JLPT past question)"
+  },
+  {
+    "id": 34,
+    "category": "vocabulary",
+    "type": "文脈規定",
+    "question": "彼は努力を重ねて、長年の苦手意識を（　）した。",
+    "choices": [
+      "放棄",
+      "悪化",
+      "克服",
+      "回避"
+    ],
+    "answer": 2,
+    "word": "克服",
+    "reading": "こくふく",
+    "meaning_my": "အခက်အခဲကို ကျော်လွှားခြင်း",
+    "explanation": "困難や欠点などに打ち勝つこと。",
+    "source": "Original practice question (not an official JLPT past question)"
+  },
+  {
+    "id": 35,
+    "category": "vocabulary",
+    "type": "文脈規定",
+    "question": "公正な競争のため、不正行為を（　）しなければならない。",
+    "choices": [
+      "採用",
+      "維持",
+      "促進",
+      "排除"
+    ],
+    "answer": 3,
+    "word": "排除",
+    "reading": "はいじょ",
+    "meaning_my": "ဖယ်ရှားပစ်ခြင်း",
+    "explanation": "不要なものや不適切なものを取り除くこと。",
+    "source": "Original practice question (not an official JLPT past question)"
+  },
+  {
+    "id": 36,
+    "category": "vocabulary",
+    "type": "文脈規定",
+    "question": "委員会は、提出された案の中から一つを（　）した。",
+    "choices": [
+      "採択",
+      "却下",
+      "撤回",
+      "放置"
+    ],
+    "answer": 0,
+    "word": "採択",
+    "reading": "さいたく",
+    "meaning_my": "အဆိုပြုချက်ကို လက်ခံရွေးချယ်ခြင်း",
+    "explanation": "複数の案などから、よいものを選んで取り上げること。",
+    "source": "Original practice question (not an official JLPT past question)"
+  },
+  {
+    "id": 37,
+    "category": "vocabulary",
+    "type": "文脈規定",
+    "question": "必要な書類が不足していたため、申請は（　）された。",
+    "choices": [
+      "継続",
+      "却下",
+      "採択",
+      "承認"
+    ],
+    "answer": 1,
+    "word": "却下",
+    "reading": "きゃっか",
+    "meaning_my": "ပယ်ချခြင်း",
+    "explanation": "申し出や申請などを認めず、退けること。",
+    "source": "Original practice question (not an official JLPT past question)"
+  },
+  {
+    "id": 38,
+    "category": "vocabulary",
+    "type": "文脈規定",
+    "question": "条件を確認したうえで、契約内容に（　）した。",
+    "choices": [
+      "撤回",
+      "疑問",
+      "承諾",
+      "拒絶"
+    ],
+    "answer": 2,
+    "word": "承諾",
+    "reading": "しょうだく",
+    "meaning_my": "သဘောတူလက်ခံခြင်း",
+    "explanation": "相手の申し出や意見を受け入れること。",
+    "source": "Original practice question (not an official JLPT past question)"
+  },
+  {
+    "id": 39,
+    "category": "vocabulary",
+    "type": "文脈規定",
+    "question": "彼は理由を説明せず、協力を（　）した。",
+    "choices": [
+      "承諾",
+      "促進",
+      "容認",
+      "拒絶"
+    ],
+    "answer": 3,
+    "word": "拒絶",
+    "reading": "きょぜつ",
+    "meaning_my": "ပြတ်ပြတ်သားသား ငြင်းပယ်ခြင်း",
+    "explanation": "要求や申し出などを強く断ること。",
+    "source": "Original practice question (not an official JLPT past question)"
+  },
+  {
+    "id": 40,
+    "category": "vocabulary",
+    "type": "文脈規定",
+    "question": "批判を受けて、会社は発表した方針を（　）した。",
+    "choices": [
+      "撤回",
+      "遂行",
+      "採択",
+      "維持"
+    ],
+    "answer": 0,
+    "word": "撤回",
+    "reading": "てっかい",
+    "meaning_my": "ပြောဆိုချက်/ဆုံးဖြတ်ချက်ကို ပြန်ရုပ်သိမ်းခြင်း",
+    "explanation": "一度決めたり述べたりしたことを取り消すこと。",
+    "source": "Original practice question (not an official JLPT past question)"
+  },
+  {
+    "id": 41,
+    "category": "vocabulary",
+    "type": "文脈規定",
+    "question": "多少の遅れは（　）するが、無断欠席は認めない。",
+    "choices": [
+      "禁止",
+      "容認",
+      "排除",
+      "拒絶"
+    ],
+    "answer": 1,
+    "word": "容認",
+    "reading": "ようにん",
+    "meaning_my": "လက်ခံခွင့်ပြုခြင်း",
+    "explanation": "完全には賛成しなくても、認めて受け入れること。",
+    "source": "Original practice question (not an official JLPT past question)"
+  },
+  {
+    "id": 42,
+    "category": "vocabulary",
+    "type": "文脈規定",
+    "question": "双方が少しずつ（　）した結果、合意に達した。",
+    "choices": [
+      "反発",
+      "固執",
+      "譲歩",
+      "対立"
+    ],
+    "answer": 2,
+    "word": "譲歩",
+    "reading": "じょうほ",
+    "meaning_my": "အလျှော့ပေးခြင်း",
+    "explanation": "対立を解決するため、自分の主張を一部引っ込めること。",
+    "source": "Original practice question (not an official JLPT past question)"
+  },
+  {
+    "id": 43,
+    "category": "vocabulary",
+    "type": "文脈規定",
+    "question": "一つの方法に（　）せず、別の案も検討すべきだ。",
+    "choices": [
+      "妥協",
+      "配慮",
+      "順応",
+      "固執"
+    ],
+    "answer": 3,
+    "word": "固執",
+    "reading": "こしつ",
+    "meaning_my": "တစ်ခုတည်းကို စွဲမြဲကပ်လျက်နေခြင်း",
+    "explanation": "一つの考えや方法に強くこだわること。",
+    "source": "Original practice question (not an official JLPT past question)"
+  },
+  {
+    "id": 44,
+    "category": "vocabulary",
+    "type": "文脈規定",
+    "question": "利用者の安全に十分（　）した設計が必要だ。",
+    "choices": [
+      "配慮",
+      "軽視",
+      "無視",
+      "誤解"
+    ],
+    "answer": 0,
+    "word": "配慮",
+    "reading": "はいりょ",
+    "meaning_my": "ဂရုတစိုက် ထည့်သွင်းစဉ်းစားခြင်း",
+    "explanation": "相手や状況を考えて、気を配ること。",
+    "source": "Original practice question (not an official JLPT past question)"
+  },
+  {
+    "id": 45,
+    "category": "vocabulary",
+    "type": "文脈規定",
+    "question": "小さな異常だからといって、決して（　）してはいけない。",
+    "choices": [
+      "評価",
+      "軽視",
+      "重視",
+      "尊重"
+    ],
+    "answer": 1,
+    "word": "軽視",
+    "reading": "けいし",
+    "meaning_my": "ပေါ့ပေါ့တန်တန် သဘောထားခြင်း",
+    "explanation": "重要ではないものとして、軽く扱うこと。",
+    "source": "Original practice question (not an official JLPT past question)"
+  },
+  {
+    "id": 46,
+    "category": "vocabulary",
+    "type": "文脈規定",
+    "question": "会議では、少数意見も（　）する必要がある。",
+    "choices": [
+      "軽視",
+      "否定",
+      "尊重",
+      "排除"
+    ],
+    "answer": 2,
+    "word": "尊重",
+    "reading": "そんちょう",
+    "meaning_my": "လေးစားတန်ဖိုးထားခြင်း",
+    "explanation": "相手の考えや権利などを大切に扱うこと。",
+    "source": "Original practice question (not an official JLPT past question)"
+  },
+  {
+    "id": 47,
+    "category": "vocabulary",
+    "type": "文脈規定",
+    "question": "監査で見つかった問題点を速やかに（　）した。",
+    "choices": [
+      "悪化",
+      "放置",
+      "隠蔽",
+      "是正"
+    ],
+    "answer": 3,
+    "word": "是正",
+    "reading": "ぜせい",
+    "meaning_my": "မှားယွင်းမှုကို ပြင်ဆင်တည့်မတ်ခြင်း",
+    "explanation": "悪い点や誤りを正しい状態に直すこと。",
+    "source": "Original practice question (not an official JLPT past question)"
+  },
+  {
+    "id": 48,
+    "category": "vocabulary",
+    "type": "文脈規定",
+    "question": "事故の事実を（　）しようとしたことが問題になった。",
+    "choices": [
+      "隠蔽",
+      "公表",
+      "報告",
+      "確認"
+    ],
+    "answer": 0,
+    "word": "隠蔽",
+    "reading": "いんぺい",
+    "meaning_my": "အမှန်တရားကို ဖုံးကွယ်ခြင်း",
+    "explanation": "都合の悪い事実などを隠すこと。",
+    "source": "Original practice question (not an official JLPT past question)"
+  },
+  {
+    "id": 49,
+    "category": "vocabulary",
+    "type": "文脈規定",
+    "question": "彼は不満を（　）に顔に出した。",
+    "choices": [
+      "慎重",
+      "露骨",
+      "微妙",
+      "巧妙"
+    ],
+    "answer": 1,
+    "word": "露骨",
+    "reading": "ろこつ",
+    "meaning_my": "ပေါ်ပေါ်ထင်ထင် / ဖုံးကွယ်မှုမရှိသော",
+    "explanation": "感情や意図などを隠さず、あからさまに表す様子。",
+    "source": "Original practice question (not an official JLPT past question)"
+  },
+  {
+    "id": 50,
+    "category": "vocabulary",
+    "type": "文脈規定",
+    "question": "犯人は（　）な手口で人々をだました。",
+    "choices": [
+      "粗雑",
+      "稚拙",
+      "巧妙",
+      "単純"
+    ],
+    "answer": 2,
+    "word": "巧妙",
+    "reading": "こうみょう",
+    "meaning_my": "ကျွမ်းကျင်လိမ္မာ၍ လှည့်စားတတ်သော",
+    "explanation": "やり方が非常にうまく、簡単には見破れない様子。",
+    "source": "Original practice question (not an official JLPT past question)"
+  },
+  {
+    "id": 51,
+    "category": "vocabulary",
+    "type": "文脈規定",
+    "question": "確認を怠ったため、仕事が（　）になってしまった。",
+    "choices": [
+      "精密",
+      "丁寧",
+      "綿密",
+      "粗雑"
+    ],
+    "answer": 3,
+    "word": "粗雑",
+    "reading": "そざつ",
+    "meaning_my": "ကြမ်းတမ်းပေါ့ဆသော",
+    "explanation": "細かいところまで注意が行き届いていない様子。",
+    "source": "Original practice question (not an official JLPT past question)"
+  },
+  {
+    "id": 52,
+    "category": "vocabulary",
+    "type": "文脈規定",
+    "question": "実験を始める前に、（　）な計画を立てた。",
+    "choices": [
+      "綿密",
+      "粗雑",
+      "大雑把",
+      "曖昧"
+    ],
+    "answer": 0,
+    "word": "綿密",
+    "reading": "めんみつ",
+    "meaning_my": "အသေးစိတ်ကျနသော",
+    "explanation": "細部まで注意深く、詳しく計画されている様子。",
+    "source": "Original practice question (not an official JLPT past question)"
+  },
+  {
+    "id": 53,
+    "category": "vocabulary",
+    "type": "文脈規定",
+    "question": "将来について（　）とした不安を感じている。",
+    "choices": [
+      "確実",
+      "漠然",
+      "明確",
+      "具体"
+    ],
+    "answer": 1,
+    "word": "漠然",
+    "reading": "ばくぜん",
+    "meaning_my": "မရေမရာဖြစ်သော",
+    "explanation": "内容や形がはっきりせず、ぼんやりしている様子。",
+    "source": "Original practice question (not an official JLPT past question)"
+  },
+  {
+    "id": 54,
+    "category": "vocabulary",
+    "type": "文脈規定",
+    "question": "録音の音声は非常に（　）で、聞き取りやすかった。",
+    "choices": [
+      "曖昧",
+      "漠然",
+      "明瞭",
+      "不鮮明"
+    ],
+    "answer": 2,
+    "word": "明瞭",
+    "reading": "めいりょう",
+    "meaning_my": "ရှင်းလင်းပြတ်သားသော",
+    "explanation": "はっきりしていて、分かりやすい様子。",
+    "source": "Original practice question (not an official JLPT past question)"
+  },
+  {
+    "id": 55,
+    "category": "vocabulary",
+    "type": "文脈規定",
+    "question": "申込書に（　）があったため、受け付けてもらえなかった。",
+    "choices": [
+      "余裕",
+      "工夫",
+      "配慮",
+      "不備"
+    ],
+    "answer": 3,
+    "word": "不備",
+    "reading": "ふび",
+    "meaning_my": "မပြည့်စုံမှု / ချို့ယွင်းချက်",
+    "explanation": "必要なものが不足していたり、整っていなかったりすること。",
+    "source": "Original practice question (not an official JLPT past question)"
+  },
+  {
+    "id": 56,
+    "category": "vocabulary",
+    "type": "文脈規定",
+    "question": "話し合いの結果、両者は（　）に解決することができた。",
+    "choices": [
+      "円満",
+      "深刻",
+      "強引",
+      "唐突"
+    ],
+    "answer": 0,
+    "word": "円満",
+    "reading": "えんまん",
+    "meaning_my": "ချောချောမွေ့မွေ့ သဘောတူညီမှုဖြင့်",
+    "explanation": "争いなどがなく、穏やかにまとまっている様子。",
+    "source": "Original practice question (not an official JLPT past question)"
+  },
+  {
+    "id": 57,
+    "category": "vocabulary",
+    "type": "文脈規定",
+    "question": "全員に（　）な基準を適用するのではなく、事情も考慮すべきだ。",
+    "choices": [
+      "多様",
+      "一律",
+      "個別",
+      "柔軟"
+    ],
+    "answer": 1,
+    "word": "一律",
+    "reading": "いちりつ",
+    "meaning_my": "အားလုံးကို တစ်ပုံစံတည်း သတ်မှတ်သော",
+    "explanation": "例外を設けず、全てを同じように扱うこと。",
+    "source": "Original practice question (not an official JLPT past question)"
+  },
+  {
+    "id": 58,
+    "category": "vocabulary",
+    "type": "文脈規定",
+    "question": "参加者の能力に応じて、（　）に指導する。",
+    "choices": [
+      "一斉",
+      "共通",
+      "個別",
+      "一律"
+    ],
+    "answer": 2,
+    "word": "個別",
+    "reading": "こべつ",
+    "meaning_my": "တစ်ဦးချင်းစီအလိုက်",
+    "explanation": "一つ一つを他と分けて扱うこと。",
+    "source": "Original practice question (not an official JLPT past question)"
+  },
+  {
+    "id": 59,
+    "category": "vocabulary",
+    "type": "副詞",
+    "question": "この薬によって症状が（　）改善した。",
+    "choices": [
+      "わずかに",
+      "徐々に",
+      "偶然に",
+      "著しく"
+    ],
+    "answer": 3,
+    "word": "著しく",
+    "reading": "いちじるしく",
+    "meaning_my": "သိသိသာသာ",
+    "explanation": "程度や変化が非常に大きい様子。",
+    "source": "Original practice question (not an official JLPT past question)"
+  },
+  {
+    "id": 60,
+    "category": "vocabulary",
+    "type": "文脈規定",
+    "question": "忙しくても、基本的な確認を（　）にしてはいけない。",
+    "choices": [
+      "おろそか",
+      "丁寧",
+      "慎重",
+      "確実"
+    ],
+    "answer": 0,
+    "word": "おろそか",
+    "reading": "おろそか",
+    "meaning_my": "ပေါ့ဆလျစ်လျူရှုသော",
+    "explanation": "大切なことを十分に注意して行わない様子。",
+    "source": "Original practice question (not an official JLPT past question)"
+  },
+  {
+    "id": 61,
+    "category": "vocabulary",
+    "type": "副詞",
+    "question": "彼は反対されると分かっていながら、（　）意見を述べた。",
+    "choices": [
+      "ひたすら",
+      "あえて",
+      "たまたま",
+      "おのずと"
+    ],
+    "answer": 1,
+    "word": "あえて",
+    "reading": "あえて",
+    "meaning_my": "သိလျက်နှင့် ရည်ရွယ်ချက်ရှိရှိ",
+    "explanation": "困難や危険があると分かっていて、意識的に行う様子。",
+    "source": "Original practice question (not an official JLPT past question)"
+  },
+  {
+    "id": 62,
+    "category": "vocabulary",
+    "type": "副詞",
+    "question": "締め切りに（　）間に合った。",
+    "choices": [
+      "当然",
+      "すでに",
+      "かろうじて",
+      "余裕で"
+    ],
+    "answer": 2,
+    "word": "かろうじて",
+    "reading": "かろうじて",
+    "meaning_my": "မနည်းကာ / ကပ်၍",
+    "explanation": "ぎりぎりのところで、何とか。",
+    "source": "Original practice question (not an official JLPT past question)"
+  },
+  {
+    "id": 63,
+    "category": "vocabulary",
+    "type": "副詞",
+    "question": "彼は合格を目指して、（　）勉強を続けた。",
+    "choices": [
+      "しぶしぶ",
+      "たまたま",
+      "おおむね",
+      "ひたすら"
+    ],
+    "answer": 3,
+    "word": "ひたすら",
+    "reading": "ひたすら",
+    "meaning_my": "တစိုက်မတ်မတ် / အဆက်မပြတ်",
+    "explanation": "他のことを考えず、一つのことだけを続ける様子。",
+    "source": "Original practice question (not an official JLPT past question)"
+  },
+  {
+    "id": 64,
+    "category": "vocabulary",
+    "type": "副詞",
+    "question": "提案は（　）反対され、採用されなかった。",
+    "choices": [
+      "ことごとく",
+      "たまに",
+      "一部",
+      "徐々に"
+    ],
+    "answer": 0,
+    "word": "ことごとく",
+    "reading": "ことごとく",
+    "meaning_my": "တစ်ခုမကျန် အားလုံး",
+    "explanation": "残らず全て。",
+    "source": "Original practice question (not an official JLPT past question)"
+  },
+  {
+    "id": 65,
+    "category": "vocabulary",
+    "type": "副詞",
+    "question": "努力を続ければ、結果は（　）ついてくる。",
+    "choices": [
+      "わざと",
+      "おのずと",
+      "無理に",
+      "急に"
+    ],
+    "answer": 1,
+    "word": "おのずと",
+    "reading": "おのずと",
+    "meaning_my": "သဘာဝအလျောက် / အလိုလို",
+    "explanation": "特に手を加えなくても、自然にそうなる様子。",
+    "source": "Original practice question (not an official JLPT past question)"
+  },
+  {
+    "id": 66,
+    "category": "vocabulary",
+    "type": "副詞",
+    "question": "内容を確認せずに、（　）個人情報を公開してはいけない。",
+    "choices": [
+      "適切に",
+      "丁寧に",
+      "むやみに",
+      "慎重に"
+    ],
+    "answer": 2,
+    "word": "むやみに",
+    "reading": "むやみに",
+    "meaning_my": "အကြောင်းမဲ့ / မဆင်မခြင်",
+    "explanation": "結果や理由をよく考えずに行う様子。",
+    "source": "Original practice question (not an official JLPT past question)"
+  },
+  {
+    "id": 67,
+    "category": "vocabulary",
+    "type": "副詞",
+    "question": "経験を積んで、仕事への理解が（　）深まった。",
+    "choices": [
+      "ますますでない",
+      "まれに",
+      "一時的に",
+      "いっそう"
+    ],
+    "answer": 3,
+    "word": "いっそう",
+    "reading": "いっそう",
+    "meaning_my": "ပို၍ / ပိုမိုပြီး",
+    "explanation": "程度がさらに増す様子。",
+    "source": "Original practice question (not an official JLPT past question)"
+  },
+  {
+    "id": 68,
+    "category": "vocabulary",
+    "type": "副詞",
+    "question": "（　）希望していた部署に配属された。",
+    "choices": [
+      "かねて",
+      "たった今",
+      "突然",
+      "その場で"
+    ],
+    "answer": 0,
+    "word": "かねて",
+    "reading": "かねて",
+    "meaning_my": "အရင်ကတည်းက / ယခင်ကတည်းက",
+    "explanation": "以前から。前もって。",
+    "source": "Original practice question (not an official JLPT past question)"
+  },
+  {
+    "id": 69,
+    "category": "vocabulary",
+    "type": "副詞",
+    "question": "当日は混雑するので、チケットを（　）購入しておいた。",
+    "choices": [
+      "直ちに",
+      "あらかじめ",
+      "あとで",
+      "偶然"
+    ],
+    "answer": 1,
+    "word": "あらかじめ",
+    "reading": "あらかじめ",
+    "meaning_my": "ကြိုတင်၍",
+    "explanation": "物事が始まる前に、前もって。",
+    "source": "Original practice question (not an official JLPT past question)"
+  },
+  {
+    "id": 70,
+    "category": "vocabulary",
+    "type": "接続表現",
+    "question": "社員の健康を守ることは、（　）会社全体の利益につながる。",
+    "choices": [
+      "つまり",
+      "たとえば",
+      "ひいては",
+      "ところが"
+    ],
+    "answer": 2,
+    "word": "ひいては",
+    "reading": "ひいては",
+    "meaning_my": "နောက်ဆုံးတွင် / ထိုမှတစ်ဆင့်",
+    "explanation": "あることが、さらに進んで別の大きな結果につながることを示す。",
+    "source": "Original practice question (not an official JLPT past question)"
+  },
+  {
+    "id": 71,
+    "category": "vocabulary",
+    "type": "接続表現",
+    "question": "大人でも難しいのだから、子どもには（　）理解できないだろう。",
+    "choices": [
+      "かえって",
+      "せめて",
+      "たとえ",
+      "まして"
+    ],
+    "answer": 3,
+    "word": "まして",
+    "reading": "まして",
+    "meaning_my": "သာ၍ပင် / ပြောစရာမလိုအောင်",
+    "explanation": "前の内容から考えて、後のことはなおさらだと示す。",
+    "source": "Original practice question (not an official JLPT past question)"
+  },
+  {
+    "id": 72,
+    "category": "vocabulary",
+    "type": "接続表現",
+    "question": "失敗したことで、（　）多くのことを学べた。",
+    "choices": [
+      "むしろ",
+      "したがって",
+      "なぜなら",
+      "ところで"
+    ],
+    "answer": 0,
+    "word": "むしろ",
+    "reading": "むしろ",
+    "meaning_my": "အစား / ထိုထက်ပင်",
+    "explanation": "二つを比べて、後の方が適切だと示す。",
+    "source": "Original practice question (not an official JLPT past question)"
+  },
+  {
+    "id": 73,
+    "category": "vocabulary",
+    "type": "副詞",
+    "question": "これは（　）個人的な意見であり、会社の公式見解ではない。",
+    "choices": [
+      "すでに",
+      "あくまで",
+      "たまたま",
+      "おそらく"
+    ],
+    "answer": 1,
+    "word": "あくまで",
+    "reading": "あくまで",
+    "meaning_my": "အဆုံးစွန်အထိ / သက်သက်",
+    "explanation": "最後までその立場や範囲を変えないことを示す。",
+    "source": "Original practice question (not an official JLPT past question)"
+  },
+  {
+    "id": 74,
+    "category": "vocabulary",
+    "type": "語彙",
+    "question": "この計画には、まだ改善の（　）がある。",
+    "choices": [
+      "余裕",
+      "余命",
+      "余地",
+      "余分"
+    ],
+    "answer": 2,
+    "word": "余地",
+    "reading": "よち",
+    "meaning_my": "နေရာလွတ် / ပြင်ဆင်နိုင်သည့် အခွင့်အလမ်း",
+    "explanation": "何かをすることができる可能性や空間。",
+    "source": "Original practice question (not an official JLPT past question)"
+  },
+  {
+    "id": 75,
+    "category": "vocabulary",
+    "type": "語彙",
+    "question": "景気回復の（　）が少しずつ見え始めた。",
+    "choices": [
+      "証拠",
+      "原因",
+      "結末",
+      "兆し"
+    ],
+    "answer": 3,
+    "word": "兆し",
+    "reading": "きざし",
+    "meaning_my": "လက္ခဏာ / အရိပ်အယောင်",
+    "explanation": "これから何かが起こりそうだと感じさせる前触れ。",
+    "source": "Original practice question (not an official JLPT past question)"
+  },
+  {
+    "id": 76,
+    "category": "vocabulary",
+    "type": "語彙",
+    "question": "会議の（　）を理解してから、資料を読んでください。",
+    "choices": [
+      "趣旨",
+      "手段",
+      "経緯",
+      "規模"
+    ],
+    "answer": 0,
+    "word": "趣旨",
+    "reading": "しゅし",
+    "meaning_my": "အဓိကရည်ရွယ်ချက် / အနှစ်သာရ",
+    "explanation": "文章や話などで、中心となる目的や意味。",
+    "source": "Original practice question (not an official JLPT past question)"
+  },
+  {
+    "id": 77,
+    "category": "vocabulary",
+    "type": "語彙",
+    "question": "問題が発生した（　）を詳しく説明してください。",
+    "choices": [
+      "成果",
+      "経緯",
+      "趣旨",
+      "規模"
+    ],
+    "answer": 1,
+    "word": "経緯",
+    "reading": "けいい",
+    "meaning_my": "ဖြစ်ပေါ်လာသည့် အစဉ်အဆက်",
+    "explanation": "物事が現在の状態になるまでの事情や過程。",
+    "source": "Original practice question (not an official JLPT past question)"
+  },
+  {
+    "id": 78,
+    "category": "vocabulary",
+    "type": "語彙",
+    "question": "事故の（　）で、周辺の道路も通行止めになった。",
+    "choices": [
+      "本音",
+      "余裕",
+      "余波",
+      "前兆"
+    ],
+    "answer": 2,
+    "word": "余波",
+    "reading": "よは",
+    "meaning_my": "နောက်ဆက်တွဲ သက်ရောက်မှု",
+    "explanation": "ある出来事の後に残る影響。",
+    "source": "Original practice question (not an official JLPT past question)"
+  },
+  {
+    "id": 79,
+    "category": "vocabulary",
+    "type": "語彙",
+    "question": "彼は会議では賛成したが、実際の（　）は違うようだ。",
+    "choices": [
+      "建前",
+      "口実",
+      "名目",
+      "本音"
+    ],
+    "answer": 3,
+    "word": "本音",
+    "reading": "ほんね",
+    "meaning_my": "စိတ်ထဲက တကယ့်သဘောထား",
+    "explanation": "表向きではなく、心の中で本当に思っていること。",
+    "source": "Original practice question (not an official JLPT past question)"
+  },
+  {
+    "id": 80,
+    "category": "vocabulary",
+    "type": "語彙",
+    "question": "規則上は認められないというのが、会社の（　）だ。",
+    "choices": [
+      "建前",
+      "本音",
+      "本質",
+      "実態"
+    ],
+    "answer": 0,
+    "word": "建前",
+    "reading": "たてまえ",
+    "meaning_my": "အပြင်ပန်းဖော်ပြထားသော သဘောထား",
+    "explanation": "表向きに示している方針や立場。",
+    "source": "Original practice question (not an official JLPT past question)"
+  },
+  {
+    "id": 81,
+    "category": "vocabulary",
+    "type": "語彙",
+    "question": "統計だけでなく、現場の（　）を調べる必要がある。",
+    "choices": [
+      "建前",
+      "実態",
+      "理想",
+      "仮説"
+    ],
+    "answer": 1,
+    "word": "実態",
+    "reading": "じったい",
+    "meaning_my": "တကယ့်အခြေအနေ",
+    "explanation": "実際の状態やありさま。",
+    "source": "Original practice question (not an official JLPT past question)"
+  },
+  {
+    "id": 82,
+    "category": "vocabulary",
+    "type": "語彙",
+    "question": "問題の（　）を見極めなければ、解決には至らない。",
+    "choices": [
+      "手順",
+      "規模",
+      "本質",
+      "表面"
+    ],
+    "answer": 2,
+    "word": "本質",
+    "reading": "ほんしつ",
+    "meaning_my": "အနှစ်သာရ / အခြေခံသဘောတရား",
+    "explanation": "そのものを成り立たせている最も重要な性質。",
+    "source": "Original practice question (not an official JLPT past question)"
+  },
+  {
+    "id": 83,
+    "category": "vocabulary",
+    "type": "語彙",
+    "question": "この議論は、全員が参加することを（　）としている。",
+    "choices": [
+      "結論",
+      "例外",
+      "結果",
+      "前提"
+    ],
+    "answer": 3,
+    "word": "前提",
+    "reading": "ぜんてい",
+    "meaning_my": "ကြိုတင်သတ်မှတ်ထားသော အခြေခံအချက်",
+    "explanation": "話や計画を進めるうえで、先に認めておく条件。",
+    "source": "Original practice question (not an official JLPT past question)"
+  },
+  {
+    "id": 84,
+    "category": "vocabulary",
+    "type": "語彙",
+    "question": "主張するなら、明確な（　）を示してください。",
+    "choices": [
+      "根拠",
+      "印象",
+      "予測",
+      "感情"
+    ],
+    "answer": 0,
+    "word": "根拠",
+    "reading": "こんきょ",
+    "meaning_my": "အထောက်အထား / အခြေခံအကြောင်းပြချက်",
+    "explanation": "判断や主張を支える理由や証拠。",
+    "source": "Original practice question (not an official JLPT past question)"
+  },
+  {
+    "id": 85,
+    "category": "vocabulary",
+    "type": "語彙",
+    "question": "彼の説明には、いくつかの（　）がある。",
+    "choices": [
+      "調和",
+      "矛盾",
+      "共通",
+      "一貫"
+    ],
+    "answer": 1,
+    "word": "矛盾",
+    "reading": "むじゅん",
+    "meaning_my": "ဆန့်ကျင်ကွဲလွဲမှု",
+    "explanation": "二つ以上の事柄の間で、つじつまが合わないこと。",
+    "source": "Original practice question (not an official JLPT past question)"
+  },
+  {
+    "id": 86,
+    "category": "vocabulary",
+    "type": "語彙",
+    "question": "彼は最初から最後まで（　）して同じ主張を続けた。",
+    "choices": [
+      "分散",
+      "変動",
+      "一貫",
+      "矛盾"
+    ],
+    "answer": 2,
+    "word": "一貫",
+    "reading": "いっかん",
+    "meaning_my": "အစမှအဆုံး တစ်သမတ်တည်းဖြစ်ခြင်း",
+    "explanation": "最初から最後まで、考え方や態度が変わらないこと。",
+    "source": "Original practice question (not an official JLPT past question)"
+  },
+  {
+    "id": 87,
+    "category": "vocabulary",
+    "type": "語彙",
+    "question": "この二つの制度は、（　）に補い合う関係にある。",
+    "choices": [
+      "一方",
+      "単独",
+      "別個",
+      "相互"
+    ],
+    "answer": 3,
+    "word": "相互",
+    "reading": "そうご",
+    "meaning_my": "အပြန်အလှန်",
+    "explanation": "互いに関係し合うこと。",
+    "source": "Original practice question (not an official JLPT past question)"
+  },
+  {
+    "id": 88,
+    "category": "vocabulary",
+    "type": "語彙",
+    "question": "一つの取引先に過度に（　）するのは危険だ。",
+    "choices": [
+      "依存",
+      "自立",
+      "独立",
+      "対抗"
+    ],
+    "answer": 0,
+    "word": "依存",
+    "reading": "いぞん",
+    "meaning_my": "မှီခိုအားထားခြင်း",
+    "explanation": "他のものを頼りにして成り立つこと。",
+    "source": "Original practice question (not an official JLPT past question)"
+  },
+  {
+    "id": 89,
+    "category": "vocabulary",
+    "type": "語彙",
+    "question": "社会に出る前に、経済的な（　）を目指している。",
+    "choices": [
+      "協調",
+      "自立",
+      "依存",
+      "従属"
+    ],
+    "answer": 1,
+    "word": "自立",
+    "reading": "じりつ",
+    "meaning_my": "ကိုယ်တိုင်ရပ်တည်နိုင်ခြင်း",
+    "explanation": "他の助けに頼らず、自分の力で生活や行動をすること。",
+    "source": "Original practice question (not an official JLPT past question)"
+  },
+  {
+    "id": 90,
+    "category": "vocabulary",
+    "type": "語彙",
+    "question": "意見が対立したため、双方が少しずつ（　）した。",
+    "choices": [
+      "反発",
+      "拒否",
+      "妥協",
+      "固執"
+    ],
+    "answer": 2,
+    "word": "妥協",
+    "reading": "だきょう",
+    "meaning_my": "အလျှော့အတင်းပြုခြင်း",
+    "explanation": "互いに譲り合って、対立を解決すること。",
+    "source": "Original practice question (not an official JLPT past question)"
+  },
+  {
+    "id": 91,
+    "category": "vocabulary",
+    "type": "語彙",
+    "question": "突然の規則変更に、社員から強い（　）が起きた。",
+    "choices": [
+      "賛同",
+      "容認",
+      "協力",
+      "反発"
+    ],
+    "answer": 3,
+    "word": "反発",
+    "reading": "はんぱつ",
+    "meaning_my": "ဆန့်ကျင်တုံ့ပြန်မှု",
+    "explanation": "相手の言動などに強く反対すること。",
+    "source": "Original practice question (not an official JLPT past question)"
+  },
+  {
+    "id": 92,
+    "category": "vocabulary",
+    "type": "語彙",
+    "question": "提案の目的に（　）する人が多かった。",
+    "choices": [
+      "賛同",
+      "反発",
+      "拒絶",
+      "疑念"
+    ],
+    "answer": 0,
+    "word": "賛同",
+    "reading": "さんどう",
+    "meaning_my": "သဘောတူထောက်ခံခြင်း",
+    "explanation": "他人の意見や考えに賛成すること。",
+    "source": "Original practice question (not an official JLPT past question)"
+  },
+  {
+    "id": 93,
+    "category": "vocabulary",
+    "type": "語彙",
+    "question": "説明が不十分だったため、参加者の間に（　）が生じた。",
+    "choices": [
+      "期待",
+      "疑念",
+      "確信",
+      "信頼"
+    ],
+    "answer": 1,
+    "word": "疑念",
+    "reading": "ぎねん",
+    "meaning_my": "သံသယစိတ်",
+    "explanation": "本当かどうか疑わしく思う気持ち。",
+    "source": "Original practice question (not an official JLPT past question)"
+  },
+  {
+    "id": 94,
+    "category": "vocabulary",
+    "type": "語彙",
+    "question": "十分な証拠を得て、彼は自分の判断に（　）を持った。",
+    "choices": [
+      "不安",
+      "懸念",
+      "確信",
+      "疑念"
+    ],
+    "answer": 2,
+    "word": "確信",
+    "reading": "かくしん",
+    "meaning_my": "ခိုင်မာသော ယုံကြည်ချက်",
+    "explanation": "間違いないと強く信じること。",
+    "source": "Original practice question (not an official JLPT past question)"
+  },
+  {
+    "id": 95,
+    "category": "vocabulary",
+    "type": "語彙",
+    "question": "重要な契約なので、内容を（　）に確認した。",
+    "choices": [
+      "軽率",
+      "粗雑",
+      "大胆",
+      "慎重"
+    ],
+    "answer": 3,
+    "word": "慎重",
+    "reading": "しんちょう",
+    "meaning_my": "သတိကြီးစွာ / ဂရုတစိုက်",
+    "explanation": "失敗しないように、注意深く行動する様子。",
+    "source": "Original practice question (not an official JLPT past question)"
+  },
+  {
+    "id": 96,
+    "category": "vocabulary",
+    "type": "語彙",
+    "question": "十分に調べずに発言したのは（　）だった。",
+    "choices": [
+      "軽率",
+      "慎重",
+      "適切",
+      "冷静"
+    ],
+    "answer": 0,
+    "word": "軽率",
+    "reading": "けいそつ",
+    "meaning_my": "မစဉ်းစားမဆင်ခြင်သော",
+    "explanation": "よく考えず、軽い気持ちで行動する様子。",
+    "source": "Original practice question (not an official JLPT past question)"
+  },
+  {
+    "id": 97,
+    "category": "vocabulary",
+    "type": "語彙",
+    "question": "緊急時こそ、（　）に状況を判断する必要がある。",
+    "choices": [
+      "動揺",
+      "冷静",
+      "興奮",
+      "混乱"
+    ],
+    "answer": 1,
+    "word": "冷静",
+    "reading": "れいせい",
+    "meaning_my": "တည်ငြိမ်အေးဆေးသော",
+    "explanation": "感情に左右されず、落ち着いている様子。",
+    "source": "Original practice question (not an official JLPT past question)"
+  },
+  {
+    "id": 98,
+    "category": "vocabulary",
+    "type": "語彙",
+    "question": "突然の知らせに、彼女は大きく（　）した。",
+    "choices": [
+      "納得",
+      "満足",
+      "動揺",
+      "安定"
+    ],
+    "answer": 2,
+    "word": "動揺",
+    "reading": "どうよう",
+    "meaning_my": "စိတ်လှုပ်ရှားတုန်လှုပ်ခြင်း",
+    "explanation": "予想外のことに驚き、心が落ち着かなくなること。",
+    "source": "Original practice question (not an official JLPT past question)"
+  },
+  {
+    "id": 99,
+    "category": "vocabulary",
+    "type": "語彙",
+    "question": "理由を聞いて、ようやく説明に（　）した。",
+    "choices": [
+      "反発",
+      "疑念",
+      "拒絶",
+      "納得"
+    ],
+    "answer": 3,
+    "word": "納得",
+    "reading": "なっとく",
+    "meaning_my": "နားလည်လက်ခံသဘောပေါက်ခြင်း",
+    "explanation": "説明などを理解し、もっともだと受け入れること。",
+    "source": "Original practice question (not an official JLPT past question)"
+  },
+  {
+    "id": 100,
+    "category": "vocabulary",
+    "type": "用法",
+    "question": "小さな文字を（　）して、入力ミスに気づかなかった。",
+    "choices": [
+      "見落と",
+      "見届け",
+      "見込",
+      "見渡"
+    ],
+    "answer": 0,
+    "word": "見落とす",
+    "reading": "みおとす",
+    "meaning_my": "မမြင်မိဘဲ လွတ်သွားခြင်း",
+    "explanation": "見るべきものをうっかり見ないでしまうこと。",
+    "source": "Original practice question (not an official JLPT past question)"
+  }
+]
