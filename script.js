@@ -10,6 +10,24 @@ let currentCategoryName = "Vocabulary";
 // Vocabulary Study
 let studyWords = [];
 let currentStudyIndex = 0;
+// Vocabulary Study Progress
+function saveVocabularyProgress() {
+
+    if (currentCategoryName !== "Vocabulary") {
+        return;
+    }
+
+    let progress = JSON.parse(
+        localStorage.getItem("vocabularyStudyProgress") || "{}"
+    );
+
+    progress[selectedChapter] = currentStudyIndex;
+
+    localStorage.setItem(
+        "vocabularyStudyProgress",
+        JSON.stringify(progress)
+    );
+}
 
 // Chapter Quiz Questions
 let chapterQuestions = [];
@@ -706,12 +724,25 @@ console.log(
 );
 
 
-        currentStudyIndex = 0;
+      if (studyWords.length === 0) {
+    alert("学習する単語がありません。");
+    return;
+}
 
-        if (studyWords.length === 0) {
-            alert("学習する単語がありません。");
-            return;
-        }
+// 保存された Vocabulary Progress を読み込む
+const savedProgress = JSON.parse(
+    localStorage.getItem("vocabularyStudyProgress") || "{}"
+);
+
+currentStudyIndex = savedProgress[chapter] ?? 0;
+
+// 範囲外の番号なら最初から始める
+if (
+    currentStudyIndex < 0 ||
+    currentStudyIndex >= studyWords.length
+) {
+    currentStudyIndex = 0;
+}
 
         document.getElementById("chapter-screen").hidden = true;
         document.getElementById("vocabulary-study-screen").hidden = false;
@@ -729,6 +760,7 @@ console.log(
 function showStudyWord() {
 
     const word = studyWords[currentStudyIndex];
+    saveVocabularyProgress();
 
     document.getElementById("study-chapter-title").textContent =
         `Vocabulary Chapter ${selectedChapter}`;
@@ -912,7 +944,20 @@ async function startShinKanzenChapter(chapter) {
             return;
         }
 
-        currentStudyIndex = 0;
+       // 保存された新完全マスター Vocabulary Progress を読み込む
+const savedProgress = JSON.parse(
+    localStorage.getItem("shinKanzenVocabularyProgress") || "{}"
+);
+
+currentStudyIndex = savedProgress[chapter] ?? 0;
+
+// 範囲外なら最初から始める
+if (
+    currentStudyIndex < 0 ||
+    currentStudyIndex >= shinKanzenStudyWords.length
+) {
+    currentStudyIndex = 0;
+}
 
         // 新完全マスター専用画面に切り替える
         document.getElementById("shin-kanzen-chapter-screen").hidden = true;
@@ -926,11 +971,26 @@ async function startShinKanzenChapter(chapter) {
     }
 }
 
-
+// 新完全マスター 最初の単語に戻る
+function firstShinKanzenWord() {
+    currentStudyIndex = 0;
+    showShinKanzenStudyWord();
+}
 // Display 新完全マスター Word
 function showShinKanzenStudyWord() {
 
     const word = shinKanzenStudyWords[currentStudyIndex];
+        // 現在の学習位置を保存する
+    let progress = JSON.parse(
+        localStorage.getItem("shinKanzenVocabularyProgress") || "{}"
+    );
+
+    progress[shinKanzenCurrentChapter] = currentStudyIndex;
+
+    localStorage.setItem(
+        "shinKanzenVocabularyProgress",
+        JSON.stringify(progress)
+    );
 
     document.getElementById("shin-study-chapter-title").textContent =
         `新完全マスター N1 - Chapter ${shinKanzenCurrentChapter}`;
