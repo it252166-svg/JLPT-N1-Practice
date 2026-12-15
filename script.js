@@ -1173,8 +1173,8 @@ function showShinKanzenGrammarChapters() {
         localStorage.getItem("shinKanzenGrammarResults") || "{}"
     );
 
-    // Chapter 1 ～ 30
-    for (let i = 1; i <= 30; i++) {
+    // Chapter 1 ～ 31
+    for (let i = 1; i <= 31; i++) {
 
         const button = document.createElement("button");
 
