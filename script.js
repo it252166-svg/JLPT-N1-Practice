@@ -44,6 +44,12 @@ let wrongQuestions = JSON.parse(
 // Category ရွေးချယ်ခြင်း
 async function selectCategory(category) {
     document.getElementById("message").hidden = true;
+
+    // Reading は専用画面で開始する
+    if (category === "reading") {
+        await startReading();
+        return;
+    }
 currentCategoryName =
     category === "vocabulary" ? "Vocabulary" : "Grammar";
     const file = `data/${category}.json`;
@@ -387,8 +393,20 @@ function retryQuiz() {
     showQuestion();
 }
 
-// Back to Category
 function backToCategories() {
+
+    // Reading画面から戻る前にProgressを保存
+    if (!document.getElementById("reading-screen").hidden) {
+        saveReadingTime();
+        saveReadingProgress();
+    }
+
+    // Reading Timerを停止
+    stopReadingInterval();
+
+    // Reading Screenを隠す
+    document.getElementById("reading-screen").hidden = true;
+
     isShinKanzenMode = false;
     isShinKanzenGrammarMode = false;
 
@@ -1358,4 +1376,546 @@ function speakWord(readingId, wordId) {
 
     // 音声再生
     speechSynthesis.speak(speech);
+}
+
+// =====================================
+// Reading Module
+// =====================================
+
+let readingQuestions = [];
+let readingIndex = 0;
+let readingAnswered = [];
+let readingTimes = [];
+let readingElapsed = 0;
+let readingStartedAt = 0;
+let readingInterval = null;
+let readingRunning = false;
+// Reading Progress 保存
+function saveReadingProgress() {
+
+    if (readingQuestions.length === 0) return;
+
+    let elapsed = readingElapsed;
+
+    if (readingRunning) {
+        elapsed += Date.now() - readingStartedAt;
+    }
+
+    const times = [...readingTimes];
+    times[readingIndex] = elapsed;
+
+    const progress = {
+        index: readingIndex,
+        answered: readingAnswered,
+        times: times,
+        elapsed: elapsed
+    };
+
+    localStorage.setItem(
+        "readingProgress",
+        JSON.stringify(progress)
+    );
+}
+
+
+// Reading Start
+async function startReading() {
+
+    try {
+        const response = await fetch("data/reading.json");
+
+        if (!response.ok) {
+            throw new Error("reading.json not found");
+        }
+
+        readingQuestions = await response.json();
+
+        if (!Array.isArray(readingQuestions) ||
+            readingQuestions.length === 0) {
+            alert("読解問題がありません。");
+            return;
+        }
+
+      // 保存された Reading Progress を読み込む
+const savedProgress = JSON.parse(
+    localStorage.getItem("readingProgress") || "null"
+);
+
+if (
+    savedProgress &&
+    savedProgress.answered &&
+    savedProgress.answered.length === readingQuestions.length &&
+    savedProgress.times &&
+    savedProgress.times.length === readingQuestions.length &&
+    savedProgress.index >= 0 &&
+    savedProgress.index < readingQuestions.length
+) {
+
+    // 前回の続きから開始
+    readingIndex = savedProgress.index;
+    readingAnswered = savedProgress.answered;
+    readingTimes = savedProgress.times;
+    readingElapsed = savedProgress.elapsed || 0;
+
+} else {
+
+    // 保存データがない場合は最初から開始
+    readingIndex = 0;
+    readingAnswered = new Array(readingQuestions.length).fill(null);
+    readingTimes = new Array(readingQuestions.length).fill(0);
+    readingElapsed = 0;
+}
+
+stopReadingInterval();
+
+        // 他の画面を隠す
+        document.querySelector(".categories").hidden = true;
+        document.querySelector("main > h2").hidden = true;
+        document.getElementById("quiz").hidden = true;
+        document.getElementById("chapter-screen").hidden = true;
+        document.getElementById("review-screen").hidden = true;
+
+        // Reading画面を表示
+        document.getElementById("message").hidden = true;
+        document.getElementById("reading-screen").hidden = false;
+
+        showReadingQuestion();
+
+    } catch (error) {
+        alert("読解データを読み込めませんでした。");
+        console.error(error);
+    }
+}
+
+
+// Reading Question Display
+function showReadingQuestion() {
+
+    stopReadingInterval();
+
+    const question = readingQuestions[readingIndex];
+
+    if (!question) return;
+
+    readingElapsed = readingTimes[readingIndex] || 0;
+
+    document.getElementById("reading-progress").textContent =
+        `問題 ${readingIndex + 1} / ${readingQuestions.length}`;
+
+    document.getElementById("reading-instruction").textContent = "";
+
+    document.getElementById("reading-question").textContent =
+        question.question || "";
+
+    document.getElementById("reading-feedback").textContent = "";
+
+    document.getElementById("reading-result").hidden = true;
+
+    // Keywordは問題を表示しただけでは出さない
+    document.getElementById("reading-keywords").hidden = true;
+    document.getElementById("reading-keyword-detail").hidden = true;
+
+    renderReadingPassage();
+
+    const choicesArea = document.getElementById("reading-choices");
+    choicesArea.innerHTML = "";
+
+    question.choices.forEach((choice, index) => {
+
+        const button = document.createElement("button");
+
+        button.textContent =
+            `${["A", "B", "C", "D"][index]}. ${choice}`;
+
+        button.onclick = () => checkReadingAnswer(index);
+
+        if (readingAnswered[readingIndex] !== null) {
+            button.disabled = true;
+
+            if (index === question.answer) {
+                button.style.background = "#d8f3dc";
+            }
+
+            if (index === readingAnswered[readingIndex] &&
+                index !== question.answer) {
+                button.style.background = "#ffd6d6";
+            }
+        }
+
+        choicesArea.appendChild(button);
+    });
+
+    if (readingAnswered[readingIndex] !== null) {
+        showReadingFeedback();
+    }
+
+    document.getElementById("reading-previous-button").disabled =
+        readingIndex === 0;
+
+ 
+document.getElementById("reading-next-button").textContent = "→";
+
+document.getElementById("reading-next-button").setAttribute(
+    "aria-label",
+    readingIndex === readingQuestions.length - 1
+        ? "結果を見る"
+        : "次の問題"
+);
+
+    updateReadingTimer();
+}
+
+
+// Passage Keyword Highlight
+function escapeReadingHTML(text) {
+    return String(text).replace(/[&<>"']/g, char => ({
+        "&": "&amp;",
+        "<": "&lt;",
+        ">": "&gt;",
+        '"': "&quot;",
+        "'": "&#39;"
+    })[char]);
+}
+
+
+function renderReadingPassage() {
+
+    const question = readingQuestions[readingIndex];
+
+    let passage = escapeReadingHTML(question.passage || "");
+
+    const keywords = question.keywords || [];
+
+    keywords.forEach(item => {
+
+        const word = escapeReadingHTML(item.word || "");
+
+        if (!word) return;
+
+        const safeWord = word.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+
+        passage = passage.replace(
+            new RegExp(safeWord, "g"),
+            `<span class="reading-highlight">${word}</span>`
+        );
+    });
+
+    document.getElementById("reading-passage").innerHTML = passage;
+}
+
+
+// Keyword 作成
+function createReadingKeywords() {
+
+    const question = readingQuestions[readingIndex];
+    const keywords = question.keywords || [];
+
+    const area = document.getElementById("reading-keywords");
+
+    area.innerHTML = "";
+
+    if (keywords.length === 0) {
+        area.textContent = "キーワードが登録されていません。";
+        area.hidden = false;
+        return;
+    }
+
+    keywords.forEach(item => {
+
+        const button = document.createElement("button");
+
+        button.textContent = item.word;
+
+        button.onclick = () => showReadingKeywordDetail(item);
+
+        area.appendChild(button);
+    });
+
+    area.hidden = false;
+}
+
+
+// Keyword Detail
+function showReadingKeywordDetail(item) {
+
+    document.getElementById("reading-keyword-detail").hidden = false;
+
+    document.getElementById("reading-keyword-word").textContent =
+        item.word || "";
+
+    document.getElementById("reading-keyword-reading").textContent =
+        item.reading || "";
+
+    document.getElementById("reading-keyword-meaning").textContent =
+        item.meaning_my || "";
+
+    document.getElementById("reading-keyword-explanation").textContent =
+        item.explanation || "";
+}
+
+
+// Answer Check
+function checkReadingAnswer(selected) {
+
+    if (readingAnswered[readingIndex] !== null) return;
+readingAnswered[readingIndex] = selected;
+
+endReadingTimer();
+
+// Progress ကို သိမ်းမယ်
+saveReadingProgress();
+
+    showReadingFeedback();
+
+    const buttons = document.querySelectorAll(
+        "#reading-choices button"
+    );
+
+    const question = readingQuestions[readingIndex];
+
+    buttons.forEach((button, index) => {
+
+        button.disabled = true;
+
+        if (index === question.answer) {
+            button.style.background = "#d8f3dc";
+        }
+
+        if (index === selected && selected !== question.answer) {
+            button.style.background = "#ffd6d6";
+        }
+    });
+}
+
+
+// Answer Feedback
+function showReadingFeedback() {
+
+    const question = readingQuestions[readingIndex];
+    const selected = readingAnswered[readingIndex];
+
+    const feedback = document.getElementById("reading-feedback");
+
+    if (selected === question.answer) {
+
+        feedback.textContent = "正解です！ 🎉";
+        feedback.style.color = "green";
+
+    } else {
+
+        feedback.textContent =
+            `不正解です。正解：${question.choices[question.answer]}`;
+
+        feedback.style.color = "red";
+    }
+
+    if (question.explanation) {
+        feedback.textContent += "\n" + question.explanation;
+    }
+}
+
+
+// Timer
+function formatReadingTime(milliseconds) {
+
+    const totalSeconds = Math.floor(milliseconds / 1000);
+
+    const hours = Math.floor(totalSeconds / 3600);
+    const minutes = Math.floor((totalSeconds % 3600) / 60);
+    const seconds = totalSeconds % 60;
+
+    return [
+        hours,
+        minutes,
+        seconds
+    ].map(number => String(number).padStart(2, "0")).join(":");
+}
+
+
+function updateReadingTimer() {
+
+    let elapsed = readingElapsed;
+
+    if (readingRunning) {
+        elapsed += Date.now() - readingStartedAt;
+    }
+
+    document.getElementById("reading-timer").textContent =
+        formatReadingTime(elapsed);
+        saveReadingProgress();
+}
+
+
+function startReadingTimer() {
+
+    if (readingRunning) return;
+
+    readingRunning = true;
+    readingStartedAt = Date.now();
+
+    readingInterval = setInterval(updateReadingTimer, 1000);
+
+    updateReadingTimer();
+    saveReadingProgress();
+}
+
+
+function endReadingTimer() {
+
+    if (!readingRunning) return;
+
+    readingElapsed += Date.now() - readingStartedAt;
+
+    stopReadingInterval();
+
+    readingTimes[readingIndex] = readingElapsed;
+
+    updateReadingTimer();
+}
+
+
+function stopReadingInterval() {
+
+    if (readingInterval !== null) {
+        clearInterval(readingInterval);
+        readingInterval = null;
+    }
+
+    readingRunning = false;
+}
+
+
+function resetReadingTimer() {
+
+    stopReadingInterval();
+
+    readingElapsed = 0;
+    readingTimes[readingIndex] = 0;
+
+    updateReadingTimer();
+}
+
+
+// Save Current Question Time
+function saveReadingTime() {
+
+    if (readingRunning) {
+        readingElapsed += Date.now() - readingStartedAt;
+        stopReadingInterval();
+    }
+
+    readingTimes[readingIndex] = readingElapsed;
+}
+
+
+// Previous Question
+function previousReadingQuestion() {
+
+    if (readingIndex <= 0) return;
+
+    saveReadingTime();
+    saveReadingProgress();
+
+    readingIndex--;
+
+    showReadingQuestion();
+}
+
+
+// Next Question
+function nextReadingQuestion() {
+
+    saveReadingTime();
+     saveReadingProgress();
+
+    if (readingIndex < readingQuestions.length - 1) {
+
+        readingIndex++;
+
+        showReadingQuestion();
+
+    } else {
+
+        showReadingResult();
+    }
+}
+
+
+// Reading Result
+function showReadingResult() {
+localStorage.removeItem("readingProgress");
+    stopReadingInterval();
+
+    const totalCorrect = readingAnswered.reduce(
+        (total, selected, index) => {
+            return total +
+                (selected === readingQuestions[index].answer ? 1 : 0);
+        },
+        0
+    );
+
+    const percentage = Math.round(
+        totalCorrect / readingQuestions.length * 100
+    );
+
+    const totalTime = readingTimes.reduce(
+        (total, time) => total + time,
+        0
+    );
+
+    document.getElementById("reading-choices").hidden = true;
+    document.getElementById("reading-question").hidden = true;
+    document.getElementById("reading-instruction").hidden = true;
+    document.getElementById("reading-feedback").hidden = true;
+    document.getElementById("reading-previous-button").hidden = true;
+    document.getElementById("reading-next-button").hidden = true;
+
+    document.getElementById("reading-result").hidden = false;
+
+    document.getElementById("reading-result-score").textContent =
+        `正解数：${totalCorrect} / ${readingQuestions.length}`;
+
+    document.getElementById("reading-result-percent").textContent =
+        `正解率：${percentage}%`;
+
+    document.getElementById("reading-result-total-time").textContent =
+        `合計時間：${formatReadingTime(totalTime)}`;
+
+    const timesArea = document.getElementById("reading-result-times");
+
+    timesArea.innerHTML = "<h3>問題ごとの時間</h3>";
+
+    readingTimes.forEach((time, index) => {
+
+        const p = document.createElement("p");
+
+        p.textContent =
+            `問題 ${index + 1}：${formatReadingTime(time)}`;
+
+        timesArea.appendChild(p);
+    });
+}
+
+
+// Retry Reading
+function startReadingAgain() {
+    localStorage.removeItem("readingProgress");
+
+    readingIndex = 0;
+
+    readingAnswered = new Array(readingQuestions.length).fill(null);
+    readingTimes = new Array(readingQuestions.length).fill(0);
+
+    readingElapsed = 0;
+
+    stopReadingInterval();
+
+    document.getElementById("reading-choices").hidden = false;
+    document.getElementById("reading-question").hidden = false;
+    document.getElementById("reading-instruction").hidden = false;
+    document.getElementById("reading-feedback").hidden = false;
+    document.getElementById("reading-previous-button").hidden = false;
+    document.getElementById("reading-next-button").hidden = false;
+
+    showReadingQuestion();
 }

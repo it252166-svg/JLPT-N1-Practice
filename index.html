@@ -288,6 +288,143 @@
 </section>
 
 
+<!-- Reading Screen -->
+<section id="reading-screen" hidden>
+
+    <button onclick="backToCategories()">
+        ← 戻る
+    </button>
+
+<!-- Reading Navigation -->
+<div class="reading-navigation">
+
+    <button
+        type="button"
+        id="reading-previous-button"
+        onclick="previousReadingQuestion()"
+        aria-label="前の問題">
+        ←
+    </button>
+
+    <h3 id="reading-progress">問題 1 / 1</h3>
+
+    <button
+        type="button"
+        id="reading-next-button"
+        onclick="nextReadingQuestion()"
+        aria-label="次の問題">
+        →
+    </button>
+
+</div>
+
+    <!-- Timer -->
+    <div class="reading-timer">
+
+        <h3 id="reading-timer">00:00:00</h3>
+
+        <button onclick="startReadingTimer()">
+            Start
+        </button>
+
+        <button onclick="endReadingTimer()">
+            End
+        </button>
+
+        <button onclick="resetReadingTimer()">
+            Reset
+        </button>
+
+    </div>
+
+    <hr>
+
+    <!-- Passage -->
+
+    <div id="reading-passage"></div>
+
+    <hr>
+
+    <!-- Question -->
+    <h3>問い</h3>
+
+    <p id="reading-instruction"></p>
+
+    <h3 id="reading-question"></h3>
+
+    <div id="reading-choices"></div>
+
+    <p id="reading-feedback"></p>
+
+<div class="reading-action-buttons">
+
+    <div class="reading-keyword-area">
+
+        <button onclick="createReadingKeywords()">
+            Keyword 作成
+        </button>
+        <button
+    type="button"
+    id="reading-show-result-button"
+    onclick="showReadingResult()">
+    結果を見る
+</button>
+        <!-- Keyword စာရင်း -->
+        <div id="reading-keywords" hidden></div>
+
+        <!-- Keyword အဓိပ္ပာယ် -->
+        <div id="reading-keyword-detail" hidden>
+
+            <h3 id="reading-keyword-word"></h3>
+
+            <p>
+                読み方：
+                <span id="reading-keyword-reading"></span>
+            </p>
+
+            <p>
+                မြန်မာအဓိပ္ပာယ်：
+                <span id="reading-keyword-meaning"></span>
+            </p>
+
+            <p>
+                解説：
+                <span id="reading-keyword-explanation"></span>
+            </p>
+
+        </div>
+
+    </div>
+
+
+</div>
+
+  
+    <!-- Result -->
+    <div id="reading-result" hidden>
+
+        <h2>読解テスト結果</h2>
+
+        <p id="reading-result-score"></p>
+
+        <p id="reading-result-percent"></p>
+
+        <p id="reading-result-total-time"></p>
+
+        <div id="reading-result-times"></div>
+
+        <button onclick="startReadingAgain()">
+            もう一度挑戦
+        </button>
+
+        <button onclick="backToCategories()">
+            カテゴリー選択に戻る
+        </button>
+
+    </div>
+
+</section>
+
     <section id="quiz" hidden>
         <h2 id="category-title"></h2>
 

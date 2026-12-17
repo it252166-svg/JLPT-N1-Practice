@@ -777,3 +777,260 @@ section > button:first-child {
 .word-header button:hover {
     background-color: #f2bfd0;
 }
+
+/* =========================
+   Reading Screen
+========================= */
+
+#reading-screen {
+    max-width: 900px;
+    margin: 20px auto;
+    padding: 20px;
+}
+
+#reading-screen h2 {
+    color: #333;
+    text-align: center;
+}
+
+#reading-screen h3 {
+    color: #444;
+}
+
+#reading-progress {
+    text-align: center;
+    font-weight: bold;
+    margin: 15px 0;
+}
+
+.reading-timer {
+    text-align: center;
+    background: #f8dce5;
+    padding: 15px;
+    border-radius: 12px;
+    margin: 20px 0;
+}
+
+#reading-timer {
+    font-size: 28px;
+    margin: 10px;
+}
+
+.reading-passage {
+    line-height: 2;
+}
+
+#reading-passage {
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    padding: 20px;
+    line-height: 2;
+    white-space: pre-wrap;
+    font-size: 16px;
+}
+
+#reading-keywords {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 15px 0;
+}
+
+#reading-keywords button {
+    background: #f8dce5;
+    color: #333;
+    border: none;
+    border-radius: 20px;
+    padding: 8px 15px;
+    cursor: pointer;
+}
+
+#reading-keyword-detail {
+    background: #fff4f7;
+    border-left: 4px solid #e8a9bd;
+    padding: 15px;
+    margin: 15px 0;
+    border-radius: 8px;
+}
+
+#reading-choices {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin: 20px 0;
+}
+
+#reading-choices button {
+    width: 100%;
+    text-align: left;
+    padding: 15px;
+    background: #fff;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+#reading-choices button:hover {
+    background: #fcecf1;
+}
+
+#reading-feedback {
+    font-weight: bold;
+    margin: 15px 0;
+}
+
+#reading-screen button {
+    margin: 5px;
+}
+
+#reading-result {
+    background: #fff4f7;
+    padding: 20px;
+    margin-top: 20px;
+    border-radius: 12px;
+}
+
+.reading-highlight {
+    background: #fff09c;
+    font-weight: bold;
+}
+.reading-action-buttons {
+    display: flex;
+    gap: 10px;
+    margin: 15px 0;
+}
+
+.reading-action-buttons button {
+    flex: 1;
+}
+.reading-keyword-area {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    align-items: flex-start;
+}
+
+#reading-keywords {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+#reading-keyword-detail {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+}
+.reading-action-buttons {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    margin: 15px 0;
+}
+
+.reading-keyword-area {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    min-width: 0;
+    gap: 10px;
+}
+
+#reading-keywords {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 0;
+}
+
+#reading-keyword-detail {
+    width: 100%;
+    padding: 12px;
+    background: #fff4f7;
+    border: 1px solid #e8a9bd;
+    border-radius: 10px;
+}
+
+#reading-next-button {
+    flex: 1;
+}
+
+@media (max-width: 600px) {
+    .reading-action-buttons {
+        flex-direction: column;
+    }
+
+    .reading-keyword-area,
+    #reading-next-button {
+        width: 100%;
+    }
+}
+
+/* Reading Question Navigation */
+.reading-navigation {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    width: 100%;
+    margin: 15px 0 20px;
+}
+
+#reading-progress {
+    flex: 1;
+    margin: 0;
+    text-align: center;
+    font-size: 18px;
+    font-weight: bold;
+    color: #8069a5;
+}
+
+#reading-previous-button,
+#reading-next-button {
+    flex: 0 0 46px;
+    width: 46px;
+    height: 46px;
+    min-height: 46px;
+    padding: 0;
+    margin: 0 !important;
+    border: 1px solid #e8dcef;
+    border-radius: 50%;
+    background: #f1ecfa;
+    color: #8069a5;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+#reading-previous-button:hover:not(:disabled),
+#reading-next-button:hover:not(:disabled) {
+    background: #e5dcf5;
+}
+
+#reading-previous-button:disabled,
+#reading-next-button:disabled {
+    opacity: 0.35;
+    cursor: not-allowed;
+}
+
+@media (max-width: 600px) {
+    .reading-navigation {
+        gap: 8px;
+    }
+
+    #reading-previous-button,
+    #reading-next-button {
+        flex-basis: 42px;
+        width: 42px;
+        height: 42px;
+        min-height: 42px;
+    }
+}
+.reading-keyword-area {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
