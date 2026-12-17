@@ -1034,3 +1034,6 @@ section > button:first-child {
     gap: 10px;
     flex-wrap: wrap;
 }
+#home-header {
+    display: block;
+}

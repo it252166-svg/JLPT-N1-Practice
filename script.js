@@ -43,6 +43,8 @@ let wrongQuestions = JSON.parse(
 
 // Category ရွေးချယ်ခြင်း
 async function selectCategory(category) {
+      // Homeのタイトルを隠す
+    document.getElementById("home-header").style.display = "none";
     document.getElementById("message").hidden = true;
 
     // Reading は専用画面で開始する
@@ -394,6 +396,7 @@ function retryQuiz() {
 }
 
 function backToCategories() {
+  document.getElementById("home-header").style.display = "block";
 
     // Reading画面から戻る前にProgressを保存
     if (!document.getElementById("reading-screen").hidden) {
@@ -446,6 +449,8 @@ function backToCategories() {
 
 
 function showReview() {
+
+    document.getElementById("home-header").style.display = "none";
     document.querySelector(".categories").hidden = true;
     document.getElementById("review-screen").hidden = false;
     document.getElementById("message").hidden = true;
@@ -1117,7 +1122,7 @@ function startShinKanzenGrammarQuiz() {
 }
 // 新完全マスター Chapter List
 function showShinKanzenChapters() {
-
+document.getElementById("home-header").style.display = "none";
     // အခြား Screen များကို ဖျောက်မယ်
     document.querySelector(".categories").hidden = true;
     document.querySelector("main > h2").hidden = true;
