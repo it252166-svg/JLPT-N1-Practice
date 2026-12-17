@@ -747,3 +747,33 @@ section > button:first-child {
 #feedback {
     white-space: pre-line;
 }
+/* Vocabulary Word + Audio Button */
+.word-header {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    width: 100%;
+    gap: 10px;
+}
+
+.word-header h2 {
+    margin: 0 auto;
+    text-align: center;
+}
+
+.word-header button {
+    position: absolute;
+    right: 0;
+    flex-shrink: 0;
+    background-color: #f8dce5;
+    border: none;
+    border-radius: 50%;
+    width: 45px;
+    height: 45px;
+    font-size: 20px;
+    cursor: pointer;
+}
+.word-header button:hover {
+    background-color: #f2bfd0;
+}

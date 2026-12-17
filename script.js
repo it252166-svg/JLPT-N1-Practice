@@ -1329,3 +1329,33 @@ function nextShinKanzenGrammar() {
     }
 }
 
+// Vocabulary 音声再生
+function speakWord(readingId, wordId) {
+
+    // 読み方を取得
+    let reading = document.getElementById(readingId).textContent.trim();
+
+    // 読み方がない場合は単語を使う
+    if (!reading) {
+        reading = document.getElementById(wordId).textContent.trim();
+    }
+
+    if (!reading) {
+        return;
+    }
+
+    // 前の音声を停止
+    speechSynthesis.cancel();
+
+    // 音声を作成
+    const speech = new SpeechSynthesisUtterance(reading);
+
+    // 日本語に設定
+    speech.lang = "ja-JP";
+
+    // 読み上げ速度
+    speech.rate = 0.85;
+
+    // 音声再生
+    speechSynthesis.speak(speech);
+}
