@@ -1037,3 +1037,82 @@ section > button:first-child {
 #home-header {
     display: block;
 }
+
+/* Lavender Modern BACK Button */
+.back-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+
+    padding: 10px 24px;
+    margin: 12px 0;
+
+    background: linear-gradient(135deg, #F1EAFE, #E5D9FA);
+    color: #735B9A;
+
+    border: 1px solid #DED0F2;
+    border-radius: 16px;
+
+    font-size: 15px;
+    font-weight: 700;
+    letter-spacing: 1px;
+
+    box-shadow: 0 4px 12px rgba(135, 104, 184, 0.15);
+
+    cursor: pointer;
+    transition: all 0.25s ease;
+}
+
+.back-button:hover {
+    background: linear-gradient(135deg, #E5D9FA, #DCCCF5);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 16px rgba(135, 104, 184, 0.22);
+}
+
+.back-button:active {
+    transform: scale(0.96);
+}
+
+.back-icon {
+    font-size: 25px;
+    line-height: 15px;
+    font-weight: 400;
+}
+
+.chapter-row {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 12px;
+}
+
+.chapter-button {
+    flex: 1;
+    text-align: left;
+}
+
+.reset-button {
+    flex-shrink: 0;
+    padding: 10px 14px;
+    background: #f8dce5;
+    color: #7a4055;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.reset-button:hover {
+    background: #f2c5d5;
+}
+
+button:disabled {
+    pointer-events: none !important;
+}
+
+.categories button {
+    position: relative;
+    z-index: 11;
+    pointer-events: auto;
+    cursor: pointer;
+}

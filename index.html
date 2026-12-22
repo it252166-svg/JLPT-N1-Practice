@@ -18,18 +18,16 @@
 </header>
     
 <main>
-    <h2>カテゴリーを選択してください</h2>
+  
 
     <div class="categories">
-        <button onclick="selectCategory('vocabulary')">
-            文字・語彙
-        </button>
+        
         <button onclick="showShinKanzenChapters()">
-    新完全マスター N1 語彙
+    語彙
         </button>
 
         <button onclick="showShinKanzenGrammarChapters()">
-    新完全マスター N1 文法
+    文法
 </button>
 
         <button onclick="selectCategory('reading')">
@@ -48,10 +46,10 @@
     <!-- Vocabulary Chapter Screen -->
 <section id="chapter-screen" hidden>
 
-    <button onclick="backToCategories()">
-        ← 戻る
-    </button>
-
+   <button class="back-button" onclick="backToCategories()">
+    <span class="back-icon">‹</span>
+    BACK
+</button>
     <h2 id="chapter-title">Vocabulary Chapters</h2>
 
     <p>Chapterを選んでください。</p>
@@ -61,8 +59,9 @@
 </section>
 <!-- 新完全マスター Chapter Screen -->
 <section id="shin-kanzen-chapter-screen" hidden>
-     <button onclick="backToCategories()">
-        ← 戻る
+    <button class="back-button" onclick="backToCategories()">
+        <span class="back-icon">‹</span>
+        BACK
     </button>
 
     <h2>新完全マスター N1 語彙</h2>
@@ -76,9 +75,9 @@
 </section>
 <!-- 新完全マスター 文法 Chapter Screen -->
 <section id="shin-kanzen-grammar-chapter-screen" hidden>
-
-    <button onclick="backToCategories()">
-        ← 戻る
+    <button class="back-button" onclick="backToCategories()">
+        <span class="back-icon">‹</span>
+        BACK
     </button>
 
     <h2>新完全マスター N1 文法</h2>
@@ -151,9 +150,10 @@
         練習を始める
     </button>
 
-    <button onclick="showShinKanzenGrammarChapters()">
-        Chapter一覧に戻る
-    </button>
+   <button class="back-button" onclick="showShinKanzenGrammarChapters()">
+    <span class="back-icon">‹</span>
+    Chapter一覧に戻る
+</button>
 
 </section>
     <!-- 新完全マスター Study Screen -->
@@ -189,7 +189,6 @@
             <span id="shin-study-explanation"></span>
         </p>
 
-    </div>
 
     <button
         id="shin-previous-word-button"
@@ -212,9 +211,10 @@
         練習を始める
     </button>
 
-    <button onclick="showShinKanzenChapters()">
-        Chapter一覧に戻る
-    </button>
+   <button class="back-button" onclick="showShinKanzenChapters()">
+    <span class="back-icon">‹</span>
+    Chapter一覧に戻る
+</button>
 
 </section>
 <!-- Vocabulary Study Screen -->
@@ -237,17 +237,17 @@
 </div>
 
         <p>
-            **読み方：**
+             <strong>読み方：</strong>
             <span id="study-reading"></span>
         </p>
 
         <p>
-            **မြန်မာအဓိပ္ပာယ်：**
+             <strong>မြန်မာအဓိပ္ပာယ်：</strong>
             <span id="study-meaning"></span>
         </p>
 
         <p>
-            **解説：**
+            <strong>解説：</strong>
             <span id="study-explanation"></span>
         </p>
 
@@ -289,8 +289,9 @@
 <!-- Reading Screen -->
 <section id="reading-screen" hidden>
 
-    <button onclick="backToCategories()">
-        ← 戻る
+   <button class="back-button" onclick="backToCategories()">
+        <span class="back-icon">‹</span>
+        BACK
     </button>
 
 <!-- Reading Navigation -->
@@ -461,7 +462,7 @@
 
     </section>
 
-    <p id="message">カテゴリーを選んでください。</p>
+    <p id="message">Choose What to Study</p>
 </main>
 
 

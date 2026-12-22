@@ -326,10 +326,6 @@ function showResult() {
     } else {
 
         // Original Vocabulary / Grammar Result
-        if (
-            document.getElementById("category-title")
-                .textContent.includes("Vocabulary")
-        ) {
 
             const isVocabulary =
                 currentCategoryName === "Vocabulary";
@@ -370,15 +366,15 @@ function showResult() {
                 JSON.stringify(results)
             );
         }
-    }
+    
 
     document.getElementById("result-score").textContent =
         `正解数：${score} / ${questions.length}`;
 
     document.getElementById("result-percent").textContent =
         `正解率：${percentage}%`;
-}
 
+}
 // Retry
 function retryQuiz() {
 
@@ -501,73 +497,83 @@ function clearReview() {
     }
 }
 // Vocabulary Chapter Selection
+
 function showVocabularyChapters() {
     document.querySelector(".categories").hidden = true;
     document.getElementById("chapter-screen").hidden = false;
-    document.getElementById("chapter-title").textContent =
-    `${currentCategoryName} Chapters`;
-    document.getElementById("message").hidden = true;
-    const currentResults =
-    currentCategoryName === "Vocabulary"
-        ? chapterResults
-        : grammarChapterResults;
 
-const storageKey =
-    currentCategoryName === "Vocabulary"
-        ? "chapterResults"
-        : "grammarChapterResults";
+    document.getElementById("chapter-title").textContent =
+        `${currentCategoryName} Chapters`;
+
+    document.getElementById("message").hidden = true;
+
     const chapterList = document.getElementById("chapter-list");
     chapterList.innerHTML = "";
 
-  const totalChapters = Math.ceil(questions.length / 10);
+    const totalChapters = Math.ceil(questions.length / 10);
 
-for (let i = 1; i <= totalChapters; i++) {
-        const button = document.createElement("button");
+    const results =
+        currentCategoryName === "Vocabulary"
+            ? chapterResults
+            : grammarChapterResults;
 
-        const result = chapterResults[i];
+    for (let i = 1; i <= totalChapters; i++) {
+
+        const result = results[i];
+
+        const chapterRow = document.createElement("div");
+        chapterRow.className = "chapter-row";
+
+        const chapterButton = document.createElement("button");
+        chapterButton.className = "chapter-button";
 
         let resultText = "未挑戦";
 
-       if (result) {
-    const bestScore = result.bestScore ?? result.score;
-    const attempts = result.attemptCount ?? 1;
+        if (result) {
+            const bestScore = result.bestScore ?? result.score;
+            const attempts = result.attemptCount ?? 1;
 
-    resultText =
-        `${result.score} / ${result.total} 正解 | Best: ${bestScore} / ${result.total} | ${attempts}回挑戦`;
-}
+            resultText =
+                `${result.score} / ${result.total} 正解 | ` +
+                `Best: ${bestScore} / ${result.total} | ` +
+                `${attempts}回挑戦`;
+        }
 
-        button.innerHTML = `
-    <strong>Chapter ${i}</strong>
-    <br>
-    <small>問題 ${(i - 1) * 10 + 1}～${i * 10}</small>
-    <br>
-    <small>${resultText}</small>
+        chapterButton.innerHTML = `
+            <strong>Chapter ${i}</strong>
+            <br>
+            <small>問題 ${(i - 1) * 10 + 1}～${Math.min(i * 10, questions.length)}</small>
+            <br>
+            <small>${resultText}</small>
 
-    <div class="progress-container">
-        <div class="progress-bar"
-             style="width: ${result ? result.percentage : 0}%">
-        </div>
-    </div>
+            <div class="progress-container">
+                <div class="progress-bar"
+                     style="width: ${result ? result.percentage : 0}%">
+                </div>
+            </div>
 
-    <small>${result ? result.percentage : 0}%</small>
-`;
-button.onclick = () => {
-    startVocabularyChapter(i);
-};
-const resetButton = document.createElement("button");
+            <small>${result ? result.percentage : 0}%</small>
+        `;
 
-resetButton.textContent = "記録リセット";
+        chapterButton.onclick = () => {
+            startVocabularyChapter(i);
+        };
 
-resetButton.onclick = (event) => {
-    event.stopPropagation();
-    resetChapterResult(i);
-};
+        const resetButton = document.createElement("button");
+        resetButton.className = "reset-button";
+        resetButton.textContent = "記録リセット";
 
-button.appendChild(resetButton);
+        resetButton.onclick = () => {
+            resetChapterResult(i);
+        };
 
-        chapterList.appendChild(button);
+        chapterRow.appendChild(chapterButton);
+        chapterRow.appendChild(resetButton);
+
+        chapterList.appendChild(chapterRow);
     }
 }
+
 
 // Start Vocabulary Chapter
 async function startVocabularyChapter(chapter) {
@@ -1120,10 +1126,13 @@ function startShinKanzenGrammarQuiz() {
     // ပထမဆုံးမေးခွန်းပြခြင်း
     showQuestion();
 }
+
 // 新完全マスター Chapter List
 function showShinKanzenChapters() {
-document.getElementById("home-header").style.display = "none";
-    // အခြား Screen များကို ဖျောက်မယ်
+
+    document.getElementById("home-header").style.display = "none";
+
+    // 他の画面を隠す
     document.querySelector(".categories").hidden = true;
     document.querySelector("main > h2").hidden = true;
     document.getElementById("message").hidden = true;
@@ -1131,7 +1140,7 @@ document.getElementById("home-header").style.display = "none";
     document.getElementById("chapter-screen").hidden = true;
     document.getElementById("shin-kanzen-study-screen").hidden = true;
 
-    // 新完全マスター Chapter Screen ကို ပြမယ်
+    // Chapter Screen ကိုပြမယ်
     document.getElementById("shin-kanzen-chapter-screen").hidden = false;
 
     const chapterList = document.getElementById(
@@ -1140,23 +1149,26 @@ document.getElementById("home-header").style.display = "none";
 
     chapterList.innerHTML = "";
 
+    // 保存されたテスト結果
+    const shinResults = JSON.parse(
+        localStorage.getItem("shinKanzenResults") || "{}"
+    );
+
     // Chapter 1 ～ 30
     for (let i = 1; i <= 30; i++) {
 
         const button = document.createElement("button");
-// 保存されたテスト結果を取得
-const shinResults = JSON.parse(
-    localStorage.getItem("shinKanzenResults") || "{}"
-);
 
-const result = shinResults[i];
+        const result = shinResults[i];
 
-if (result) {
-    button.textContent =
-        `Chapter ${i} - ${result.bestScore}/${result.total}点`;
-} else {
-    button.textContent = `Chapter ${i} - 未受験`;
-}
+        if (result) {
+            const bestScore = result.bestScore ?? result.score;
+
+            button.textContent =
+                `Chapter ${i} - ${bestScore}/${result.total}点`;
+        } else {
+            button.textContent = `Chapter ${i} - 未受験`;
+        }
 
         button.onclick = function () {
             startShinKanzenChapter(i);
@@ -1352,36 +1364,69 @@ function nextShinKanzenGrammar() {
     }
 }
 
+
 // Vocabulary 音声再生
 function speakWord(readingId, wordId) {
 
-    // 読み方を取得
-    let reading = document.getElementById(readingId).textContent.trim();
-
-    // 読み方がない場合は単語を使う
-    if (!reading) {
-        reading = document.getElementById(wordId).textContent.trim();
-    }
-
-    if (!reading) {
+    if (!("speechSynthesis" in window)) {
+        alert("このブラウザは音声再生に対応していません。");
         return;
     }
 
-    // 前の音声を停止
-    speechSynthesis.cancel();
+    const readingElement = document.getElementById(readingId);
+    const wordElement = document.getElementById(wordId);
 
-    // 音声を作成
+    if (!readingElement || !wordElement) {
+        console.error("Vocabulary element not found");
+        return;
+    }
+
+    let reading = readingElement.textContent.trim();
+
+    if (!reading || reading === "なし") {
+        reading = wordElement.textContent.trim();
+    }
+
+    if (!reading || reading === "なし") return;
+
+    const synth = window.speechSynthesis;
+
+    synth.cancel();
+
     const speech = new SpeechSynthesisUtterance(reading);
 
-    // 日本語に設定
     speech.lang = "ja-JP";
-
-    // 読み上げ速度
     speech.rate = 0.85;
+    speech.pitch = 1;
+    speech.volume = 1;
 
-    // 音声再生
-    speechSynthesis.speak(speech);
+    function playJapaneseVoice() {
+
+        const voices = synth.getVoices();
+
+        const japaneseVoice = voices.find(
+            voice => voice.lang.toLowerCase() === "ja-jp"
+        ) || voices.find(
+            voice => voice.lang.toLowerCase().startsWith("ja")
+        );
+
+        if (japaneseVoice) {
+            speech.voice = japaneseVoice;
+        }
+
+        synth.speak(speech);
+    }
+
+    if (synth.getVoices().length > 0) {
+        playJapaneseVoice();
+    } else {
+        synth.onvoiceschanged = function () {
+            playJapaneseVoice();
+            synth.onvoiceschanged = null;
+        };
+    }
 }
+
 
 // =====================================
 // Reading Module
@@ -1495,6 +1540,14 @@ stopReadingInterval();
 
 // Reading Question Display
 function showReadingQuestion() {
+    // Reading画面の表示を元に戻す
+document.getElementById("reading-choices").hidden = false;
+document.getElementById("reading-question").hidden = false;
+document.getElementById("reading-instruction").hidden = false;
+document.getElementById("reading-feedback").hidden = false;
+
+document.getElementById("reading-previous-button").hidden = false;
+document.getElementById("reading-next-button").hidden = false;
 
     stopReadingInterval();
 
