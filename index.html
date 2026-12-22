@@ -48,7 +48,6 @@
 
    <button class="back-button" onclick="backToCategories()">
     <span class="back-icon">‹</span>
-    BACK
 </button>
     <h2 id="chapter-title">Vocabulary Chapters</h2>
 
@@ -61,10 +60,8 @@
 <section id="shin-kanzen-chapter-screen" hidden>
     <button class="back-button" onclick="backToCategories()">
         <span class="back-icon">‹</span>
-        BACK
     </button>
 
-    <h2>新完全マスター N1 語彙</h2>
 
     <p>Chapterを選んでください。</p>
 
@@ -77,10 +74,7 @@
 <section id="shin-kanzen-grammar-chapter-screen" hidden>
     <button class="back-button" onclick="backToCategories()">
         <span class="back-icon">‹</span>
-        BACK
     </button>
-
-    <h2>新完全マスター N1 文法</h2>
 
     <p>Chapterを選んでください。</p>
 
@@ -152,20 +146,21 @@
 
    <button class="back-button" onclick="showShinKanzenGrammarChapters()">
     <span class="back-icon">‹</span>
-    Chapter一覧に戻る
 </button>
 
 </section>
     <!-- 新完全マスター Study Screen -->
 <section id="shin-kanzen-study-screen" hidden>
-
-    <h2 id="shin-study-chapter-title">
-        新完全マスター N1
-    </h2>
+<div class="study-header">
+    <button class="back-button" onclick="showShinKanzenChapters()">
+        <span class="back-icon">‹</span>
+     
+    </button>
 
     <h3>単語学習</h3>
+     <p id="shin-study-word-number">単語 1 / 10</p>
+</div>
 
-    <p id="shin-study-word-number">単語 1 / 10</p>
 <div class="word-header">
     <h2 id="shin-study-word"></h2>
 
@@ -173,21 +168,38 @@
         🔊
     </button>
 </div>
+<!-- ON / OFF Button -->
+<div class="detail-toggle">
+    <span>単語の詳細</span>
 
-        <p>
-            読み方：
-            <span id="shin-study-reading"></span>
-        </p>
+    <label class="switch">
+        <input type="checkbox" id="detail-toggle"
+            onchange="toggleWordDetails()">
+        <span class="slider"></span>
+    </label>
 
-        <p>
-            မြန်မာအဓိပ္ပာယ်：
-            <span id="shin-study-meaning"></span>
-        </p>
+    <span id="detail-toggle-status"></span>
+</div>
 
-        <p>
-            解説：
-            <span id="shin-study-explanation"></span>
-        </p>
+<!-- Word Details -->
+<div id="word-details" hidden>
+
+    <p>
+        読み方：
+        <span id="shin-study-reading"></span>
+    </p>
+
+    <p>
+        မြန်မာအဓိပ္ပာယ်：
+        <span id="shin-study-meaning"></span>
+    </p>
+
+    <p>
+        解説：
+        <span id="shin-study-explanation"></span>
+    </p>
+
+</div>
 
 
     <button
@@ -210,11 +222,6 @@
     <button onclick="startShinKanzenQuiz()">
         練習を始める
     </button>
-
-   <button class="back-button" onclick="showShinKanzenChapters()">
-    <span class="back-icon">‹</span>
-    Chapter一覧に戻る
-</button>
 
 </section>
 <!-- Vocabulary Study Screen -->
@@ -291,7 +298,6 @@
 
    <button class="back-button" onclick="backToCategories()">
         <span class="back-icon">‹</span>
-        BACK
     </button>
 
 <!-- Reading Navigation -->

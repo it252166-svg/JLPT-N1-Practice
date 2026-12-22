@@ -430,7 +430,7 @@ function backToCategories() {
 
     // Category Screen
     document.querySelector(".categories").hidden = false;
-    document.querySelector("main > h2").hidden = false;
+  
 
     document.getElementById("message").hidden = false;
     document.getElementById("message").textContent =
@@ -1021,9 +1021,6 @@ function showShinKanzenStudyWord() {
         JSON.stringify(progress)
     );
 
-    document.getElementById("shin-study-chapter-title").textContent =
-        `新完全マスター N1 - Chapter ${shinKanzenCurrentChapter}`;
-
     document.getElementById("shin-study-word-number").textContent =
         `単語 ${currentStudyIndex + 1} / ${shinKanzenStudyWords.length}`;
 
@@ -1134,7 +1131,7 @@ function showShinKanzenChapters() {
 
     // 他の画面を隠す
     document.querySelector(".categories").hidden = true;
-    document.querySelector("main > h2").hidden = true;
+ 
     document.getElementById("message").hidden = true;
 
     document.getElementById("chapter-screen").hidden = true;
@@ -1183,7 +1180,6 @@ function showShinKanzenGrammarChapters() {
 
     // 他の画面を隠す
     document.querySelector(".categories").hidden = true;
-    document.querySelector("main > h2").hidden = true;
     document.getElementById("message").hidden = true;
 
     document.getElementById("chapter-screen").hidden = true;
@@ -1520,7 +1516,7 @@ stopReadingInterval();
 
         // 他の画面を隠す
         document.querySelector(".categories").hidden = true;
-        document.querySelector("main > h2").hidden = true;
+     
         document.getElementById("quiz").hidden = true;
         document.getElementById("chapter-screen").hidden = true;
         document.getElementById("review-screen").hidden = true;
@@ -1976,4 +1972,18 @@ function startReadingAgain() {
     document.getElementById("reading-next-button").hidden = false;
 
     showReadingQuestion();
+}
+function toggleWordDetails() {
+
+    const toggle = document.getElementById("detail-toggle");
+    const details = document.getElementById("word-details");
+    const status = document.getElementById("detail-toggle-status");
+
+    if (toggle.checked) {
+        details.hidden = false;
+       
+    } else {
+        details.hidden = true;
+        status.textContent = "OFF";
+    }
 }
