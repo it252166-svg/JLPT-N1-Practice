@@ -1129,15 +1129,12 @@ function showShinKanzenChapters() {
 
     document.getElementById("home-header").style.display = "none";
 
-    // 他の画面を隠す
     document.querySelector(".categories").hidden = true;
- 
     document.getElementById("message").hidden = true;
 
     document.getElementById("chapter-screen").hidden = true;
     document.getElementById("shin-kanzen-study-screen").hidden = true;
 
-    // Chapter Screen ကိုပြမယ်
     document.getElementById("shin-kanzen-chapter-screen").hidden = false;
 
     const chapterList = document.getElementById(
@@ -1146,7 +1143,6 @@ function showShinKanzenChapters() {
 
     chapterList.innerHTML = "";
 
-    // 保存されたテスト結果
     const shinResults = JSON.parse(
         localStorage.getItem("shinKanzenResults") || "{}"
     );
@@ -1154,24 +1150,109 @@ function showShinKanzenChapters() {
     // Chapter 1 ～ 30
     for (let i = 1; i <= 30; i++) {
 
-        const button = document.createElement("button");
-
         const result = shinResults[i];
+
+        // Chapter Card
+        const card = document.createElement("div");
+        card.className = "shin-chapter-card";
+
+        // Chapter Title
+        const title = document.createElement("h3");
+        title.textContent = `Chapter ${i}`;
+
+        // Score
+        const scoreText = document.createElement("p");
 
         if (result) {
             const bestScore = result.bestScore ?? result.score;
 
-            button.textContent =
-                `Chapter ${i} - ${bestScore}/${result.total}点`;
+            scoreText.textContent =
+                `Best: ${bestScore} / ${result.total}点`;
         } else {
-            button.textContent = `Chapter ${i} - 未受験`;
+            scoreText.textContent = "未受験";
         }
 
-        button.onclick = function () {
+        // Progress Bar
+        const progressContainer = document.createElement("div");
+        progressContainer.className = "progress-container";
+
+        const progressBar = document.createElement("div");
+        progressBar.className = "progress-bar";
+
+        progressBar.style.width =
+            `${result ? result.bestPercentage ?? result.percentage : 0}%`;
+
+        progressContainer.appendChild(progressBar);
+
+        // Button Area
+        const buttonArea = document.createElement("div");
+        buttonArea.className = "shin-chapter-buttons";
+
+        // 単語練習 Button
+        const studyButton = document.createElement("button");
+        studyButton.className = "shin-study-button";
+        studyButton.textContent = "単語練習";
+
+        studyButton.onclick = () => {
             startShinKanzenChapter(i);
         };
 
-        chapterList.appendChild(button);
+        // Exercise Button
+        const exerciseButton = document.createElement("button");
+        exerciseButton.className = "start-button";
+        exerciseButton.textContent = "Exercise";
+
+        exerciseButton.onclick = () => {
+            startShinKanzenExercise(i);
+        };
+
+        buttonArea.appendChild(studyButton);
+        buttonArea.appendChild(exerciseButton);
+
+        // Card Layout
+        card.appendChild(title);
+        card.appendChild(scoreText);
+        card.appendChild(progressContainer);
+        card.appendChild(buttonArea);
+
+        chapterList.appendChild(card);
+    }
+}
+
+// 新完全マスター Chapter Exercise Start
+async function startShinKanzenExercise(chapter) {
+
+    try {
+
+        shinKanzenCurrentChapter = chapter;
+
+        const response = await fetch(
+            `data/shin-kanzen-chapter${chapter}-questions.json`
+        );
+
+        if (!response.ok) {
+            throw new Error("Question file not found");
+        }
+
+        shinKanzenQuestions = await response.json();
+
+        if (shinKanzenQuestions.length === 0) {
+            alert("問題がありません。");
+            return;
+        }
+
+        // Study Screen မဖြတ်ဘဲ Quiz ကို တိုက်ရိုက်စမယ်
+        document.getElementById(
+            "shin-kanzen-chapter-screen"
+        ).hidden = true;
+
+        startShinKanzenQuiz();
+
+    } catch (error) {
+
+        alert("問題データを読み込めませんでした。");
+        console.error(error);
+
     }
 }
 
@@ -1980,10 +2061,8 @@ function toggleWordDetails() {
     const status = document.getElementById("detail-toggle-status");
 
     if (toggle.checked) {
-        details.hidden = false;
-       
+        details.hidden = false;  
     } else {
         details.hidden = true;
-        status.textContent = "OFF";
     }
 }

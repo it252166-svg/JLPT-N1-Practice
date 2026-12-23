@@ -176,7 +176,30 @@ button:disabled {
     border-radius: 24px;
     box-shadow: var(--shadow);
 }
+/* Shin Kanzen Study Screen - Full Height */
 
+#shin-kanzen-study-screen {
+    width: 100%;
+    max-width: none;
+    min-height: 100vh;
+    margin: 0;
+    padding: 20px;
+
+    display: flex;
+    flex-direction: column;
+
+    border-radius: 0;
+    box-sizing: border-box;
+}
+@media (max-width: 600px) {
+    #shin-kanzen-study-screen {
+        width: 100%;
+        min-height: 100vh;
+        margin: 0;
+        padding: 15px 12px;
+        border-radius: 0;
+    }
+}
 /* Chapter selection */
 .chapter-list {
     display: grid;
@@ -762,18 +785,6 @@ section > button:first-child {
     text-align: center;
 }
 
-.word-header button {
-    position: absolute;
-    right: 0;
-    flex-shrink: 0;
-    background-color: #f8dce5;
-    border: none;
-    border-radius: 50%;
-    width: 45px;
-    height: 45px;
-    font-size: 20px;
-    cursor: pointer;
-}
 .word-header button:hover {
     background-color: #f2bfd0;
 }
@@ -1189,4 +1200,509 @@ button:disabled {
 
 #word-details[hidden] {
     display: none;
+}
+/* =================================
+   Small Shin Kanzen Navigation Bar
+================================= */
+
+#shin-kanzen-study-screen .shin-navigation {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    height: 42px;
+    min-height: 42px;
+    margin: 15px 0;
+    padding: 0 12px;
+    background: #f5f1fc;
+    border: 1px solid #e5dcf2;
+    border-radius: 10px;
+    box-sizing: border-box;
+}
+
+#shin-kanzen-study-screen .shin-arrow-button {
+    width: 35px;
+    height: 32px;
+    min-height: 32px;
+    padding: 0 !important;
+    margin: 0 !important;
+    background: transparent !important;
+    border: none !important;
+    color: #907bbd !important;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+#shin-kanzen-study-screen .shin-first-button {
+    padding: 4px 14px !important;
+    margin: 0 !important;
+    background: transparent !important;
+    border: none !important;
+    color: #907bbd !important;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+#shin-kanzen-study-screen .shin-navigation button:hover:not(:disabled) {
+    background: #e9e1f5 !important;
+    box-shadow: none !important;
+    transform: none;
+    border-radius: 8px;
+}
+
+@media (max-width: 600px) {
+    #shin-kanzen-study-screen .shin-navigation {
+        height: 38px;
+        min-height: 38px;
+        padding: 0 8px;
+    }
+
+    #shin-kanzen-study-screen .shin-arrow-button {
+        font-family: Arial, sans-serif;
+    font-size: 32px;
+    font-weight: 300;
+    color: #907bbd !important;
+    }
+
+    #shin-kanzen-study-screen .shin-first-button {
+        font-size: 23px;
+    color: #907bbd !important;
+    }
+}
+
+.shin-bottom-navigation button:hover {
+    background: #f0e5ef !important;
+    transform: translateY(-3px);
+}
+
+.shin-bottom-navigation button:active {
+    transform: scale(0.93);
+}
+
+/* Shin Kanzen Bottom Navigation */
+
+.shin-bottom-navigation {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 18px;
+
+    width: 100%;
+    min-height: 82px;
+    margin-top: auto;
+    padding: 14px 5%;
+
+    box-sizing: border-box;
+    background: #fbfafc;
+    border-top: 1px solid #f0e5ef;
+    border-radius: 20px 20px 0 0;
+}
+
+.shin-bottom-navigation button {
+    flex: 1;
+    height: 54px;
+    min-height: 54px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 12px 10px !important;
+    margin: 0 !important;
+
+    border: 2px solid #907bbd;
+    border-radius: 25px;
+
+    background: transparent !important;
+    color: #907bbd !important;
+
+    font-size: 16px;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+    .shin-bottom-navigation {
+        gap: 8px;
+        padding: 12px 5%;
+    }
+
+    .shin-bottom-navigation button {
+        font-size: 13px;
+        padding: 8px 4px !important;
+    }
+}
+
+/* 新完全マスター Chapter Card */
+
+#shin-kanzen-chapter-list {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 16px;
+}
+
+.shin-chapter-card {
+    min-height: 88px;
+    padding: 16px;
+
+    border-radius: 18px;
+    background: #f0e5ef;
+
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.shin-chapter-card:nth-child(even) {
+    background: #eee8fb;
+}
+
+.shin-chapter-card h3 {
+    margin: 0;
+    color: #907bbd;
+}
+
+.shin-chapter-card p {
+    margin: 0;
+    color: #8069a5;
+}
+
+/* Chapter Buttons */
+
+.shin-chapter-buttons {
+    display: flex;
+    gap: 8px;
+    margin-top: 8px;
+}
+
+.shin-chapter-buttons button {
+    flex: 1;
+    min-width: 0;
+    padding: 10px 5px;
+
+    border: none;
+    border-radius: 12px;
+
+    font-size: 13px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.shin-chapter-buttons .shin-study-button {
+    background: #f8dce5;
+    color: #b65f83;
+}
+
+.shin-chapter-buttons .start-button {
+    background: #e3f3eb;
+    color: #568c75;
+}
+
+@media (max-width: 480px) {
+    #shin-kanzen-chapter-list {
+        gap: 10px;
+    }
+
+    .shin-chapter-card {
+        padding: 12px;
+    }
+}
+/* Bottom Navigation Icons */
+
+.shin-bottom-navigation button {
+    width: 54px;
+    height: 54px;
+    flex: 1;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 12px !important;
+
+    border: 2px solid #907bbd;
+    border-radius: 18px;
+
+    background: transparent !important;
+    color: #907bbd !important;
+
+    cursor: pointer;
+}
+
+.shin-bottom-navigation button svg {
+    width: 25px;
+    height: 25px;
+
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 2;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.shin-bottom-navigation button:hover {
+    background: #f0e5ef !important;
+    transform: translateY(-3px);
+}
+/* Study Header - Detail Toggle Right Side */
+
+#shin-kanzen-study-screen .study-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    width: 100%;
+    margin-bottom: 20px;
+}
+
+#shin-kanzen-study-screen .study-header h3 {
+    margin: 0;
+    text-align: left;
+    white-space: nowrap;
+}
+
+.study-header-right {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 15px;
+    min-width: 0;
+}
+
+#shin-study-word-number {
+    margin: 0;
+    white-space: nowrap;
+}
+
+#shin-kanzen-study-screen .detail-toggle {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 8px;
+    margin: 0;
+    white-space: nowrap;
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+
+    #shin-kanzen-study-screen .study-header {
+        gap: 6px;
+    }
+
+    .study-header-right {
+        gap: 8px;
+    }
+
+    #shin-kanzen-study-screen .study-header h3 {
+        font-size: 16px;
+    }
+
+    #shin-study-word-number {
+        font-size: 12px;
+        padding: 5px 8px;
+    }
+
+    #shin-kanzen-study-screen .detail-toggle {
+        gap: 5px;
+        font-size: 11px;
+    }
+
+    .switch {
+        width: 40px;
+        height: 23px;
+    }
+
+    .slider::before {
+        width: 17px;
+        height: 17px;
+    }
+
+    .switch input:checked + .slider::before {
+        transform: translateX(17px);
+    }
+}/* Shin Kanzen Word Header */
+#shin-kanzen-study-screen .word-header {
+    position: relative;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border: 2px solid #e8d5e8;
+    border-radius: 12px;
+
+    padding: 15px 50px;
+    margin: 15px 0;
+
+    background: #ffffff;
+    box-sizing: border-box;
+}
+
+/* Word - Center */
+#shin-kanzen-study-screen .word-header h2 {
+    margin: 0;
+    text-align: center;
+}
+
+/* Audio Icon Button */
+#shin-kanzen-study-screen .word-audio-button {
+    position: absolute;
+    right: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+
+    width: 42px;
+    height: 42px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: transparent;
+    border: none;
+    border-radius: 50%;
+
+    color: #b65f83;
+    cursor: pointer;
+
+    transition: all 0.2s ease;
+}
+#shin-kanzen-study-screen .word-header .word-audio-button svg {
+    width: 42px !important;
+    height: 42px !important;
+
+    transform: scale(1.5);
+    transform-origin: center;
+
+    display: block;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.8;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+#shin-kanzen-study-screen .word-audio-button:hover {
+    background: #fff0f5;
+    transform: translateY(-50%) scale(1.1);
+}
+
+#shin-kanzen-study-screen .word-audio-button:active {
+    transform: translateY(-50%) scale(0.9);
+}
+#shin-kanzen-study-screen .word-header .word-audio-button svg {
+    width: 42px !important;
+    height: 42px !important;
+    max-width: none;
+    max-height: none;
+}
+/* =================================
+   Shin Kanzen Word Header + Audio
+================================= */
+
+#shin-kanzen-study-screen .word-header {
+    position: relative;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 100%;
+    min-height: 76px;
+
+    padding: 12px 65px;
+    margin: 15px 0;
+
+    background: #ffffff;
+    border: 2px solid #e8d5e8;
+    border-radius: 14px;
+
+    box-sizing: border-box;
+}
+
+#shin-kanzen-study-screen .word-header h2 {
+    margin: 0;
+    text-align: center;
+}
+
+/* Audio Button */
+#shin-kanzen-study-screen .word-audio-button {
+    position: absolute;
+    top: 50%;
+    right: 15px;
+    transform: translateY(-50%);
+
+    width: 44px;
+    height: 44px;
+    min-width: 44px;
+    min-height: 44px;
+
+    padding: 0 !important;
+    margin: 0 !important;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    color: #e8d5e8;
+    background: #ffffff !important;
+
+    border: 2px solid #f5d7f5 !important;
+    border-radius: 50%;
+
+    box-sizing: border-box;
+}
+
+/* Speaker Icon */
+#shin-kanzen-study-screen .word-audio-button svg {
+    display: block;
+
+    width: 23px !important;
+    height: 23px !important;
+
+    max-width: 23px;
+    max-height: 23px;
+
+    transform: none !important;
+
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.8;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+/* Hover */
+#shin-kanzen-study-screen .word-audio-button:hover {
+    background: #fff0f5 !important;
+    transform: translateY(-50%) scale(1.08);
+}
+
+/* Click */
+#shin-kanzen-study-screen .word-audio-button:active {
+    transform: translateY(-50%) scale(0.95);
+}
+
+/* Speaker Icon */
+#shin-kanzen-study-screen .word-audio-button svg {
+    display: block;
+    width: 24px;
+    height: 24px;
+
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.8;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+#shin-kanzen-study-screen .word-audio-button:hover {
+    background: #fff0f5 !important;
+    transform: translateY(-50%) scale(1.12);
+}
+
+#shin-kanzen-study-screen .word-audio-button:active {
+    transform: translateY(-50%) scale(0.9);
 }

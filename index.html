@@ -125,22 +125,17 @@
         </p>
 
     </div>
+<button id="previous-word-button" onclick="previousStudyWord()">
+        前の単語
+    </button>
 
-   <button
-    id="previous-shin-grammar-button"
-    onclick="previousShinKanzenGrammar()">
-    前の文法
-</button>
-
-<button
-    id="next-shin-grammar-button"
-    onclick="nextShinKanzenGrammar()">
-    次の文法
-</button>
+    <button id="next-word-button" onclick="nextStudyWord()">
+        次の単語
+    </button>
 
     <hr>
 
-    <button onclick="startShinKanzenGrammarQuiz()">
+    <button onclick="startQuizAfterStudy()">
         練習を始める
     </button>
 
@@ -152,33 +147,73 @@
     <!-- 新完全マスター Study Screen -->
 <section id="shin-kanzen-study-screen" hidden>
 <div class="study-header">
-    <button class="back-button" onclick="showShinKanzenChapters()">
-        <span class="back-icon">‹</span>
-     
-    </button>
 
     <h3>単語学習</h3>
-     <p id="shin-study-word-number">単語 1 / 10</p>
+
+    <div class="study-header-right">
+
+        <p id="shin-study-word-number">
+            単語 1 / 10
+        </p>
+
+        <div class="detail-toggle">
+
+
+            <label class="switch">
+                <input type="checkbox"
+                    id="detail-toggle"
+                    onchange="toggleWordDetails()">
+                <span class="slider"></span>
+            </label>
+
+            <span id="detail-toggle-status"></span>
+
+        </div>
+
+    </div>
+
+</div>
+<div class="shin-navigation">
+
+    <!-- Previous -->
+    <button
+        id="shin-previous-word-button"
+        class="shin-arrow-button"
+        onclick="previousShinKanzenWord()">
+        ‹
+    </button>
+
+    <!-- Restart -->
+    <button
+        class="shin-first-button"
+        onclick="firstShinKanzenWord()">
+        ↺
+    </button>
+
+    <!-- Next -->
+    <button
+        id="shin-next-word-button"
+        class="shin-arrow-button"
+        onclick="nextShinKanzenWord()">
+        ›
+    </button>
+
 </div>
 
 <div class="word-header">
     <h2 id="shin-study-word"></h2>
 
-    <button onclick="speakWord('shin-study-reading', 'shin-study-word')">
-        🔊
-    </button>
-</div>
-<!-- ON / OFF Button -->
-<div class="detail-toggle">
-    <span>単語の詳細</span>
-
-    <label class="switch">
-        <input type="checkbox" id="detail-toggle"
-            onchange="toggleWordDetails()">
-        <span class="slider"></span>
-    </label>
-
-    <span id="detail-toggle-status"></span>
+    <button
+    class="word-audio-button"
+    onclick="speakWord('shin-study-reading', 'shin-study-word')"
+    aria-label="音声を再生"
+    title="音声を再生">
+    <svg viewBox="0 0 24 24">
+        <path d="M11 5L6 9H3V15H6L11 19V5Z"></path>
+        <path d="M15.5 8.5C17.5 10.5 17.5 13.5 15.5 15.5"></path>
+        <path d="M19 5C23 9 23 15 19 19"></path>
+    </svg>
+</button>
 </div>
 
 <!-- Word Details -->
@@ -202,27 +237,49 @@
 </div>
 
 
-    <button
-        id="shin-previous-word-button"
-        onclick="previousShinKanzenWord()">
-        前の単語
+
+
+<div class="shin-bottom-navigation">
+
+    <!-- Back -->
+    <button class="back-button"
+        onclick="showShinKanzenChapters()"
+        aria-label="Back"
+        title="Back">
+        <svg viewBox="0 0 24 24">
+            <path d="M19 12H5"></path>
+            <path d="M12 19L5 12L12 5"></path>
+        </svg>
     </button>
 
-    <button
-        id="shin-next-word-button"
-        onclick="nextShinKanzenWord()">
-        次の単語
-    </button>
-    <button onclick="firstShinKanzenWord()">
-    最初に戻る
-</button>
-
-    <hr>
-
-    <button onclick="startShinKanzenQuiz()">
-        練習を始める
+    <!-- Home -->
+    <button class="home-button"
+        onclick="backToCategories()"
+        aria-label="Home"
+        title="Home">
+        <svg viewBox="0 0 24 24">
+            <path d="M3 10.5L12 3L21 10.5"></path>
+            <path d="M5.5 9V21H18.5V9"></path>
+            <path d="M9.5 21V14H14.5V21"></path>
+        </svg>
     </button>
 
+    <!-- Exercise -->
+    <button class="start-button"
+        onclick="startShinKanzenQuiz()"
+        aria-label="Exercise"
+        title="Exercise">
+        <svg viewBox="0 0 24 24">
+            <path d="M8 5H19"></path>
+            <path d="M8 12H19"></path>
+            <path d="M8 19H19"></path>
+            <path d="M4 5H4.01"></path>
+            <path d="M4 12H4.01"></path>
+            <path d="M4 19H4.01"></path>
+        </svg>
+    </button>
+
+</div>
 </section>
 <!-- Vocabulary Study Screen -->
 <section id="vocabulary-study-screen" hidden>
@@ -259,20 +316,29 @@
         </p>
 
     </div>
+<div class="study-navigation">
 
-    <button id="previous-word-button" onclick="previousStudyWord()">
-        前の単語
+    <button
+        id="previous-word-button"
+        class="study-arrow-button"
+        onclick="previousStudyWord()">
+        ←
     </button>
 
-    <button id="next-word-button" onclick="nextStudyWord()">
-        次の単語
-    </button>
-
-    <hr>
-
-    <button onclick="startQuizAfterStudy()">
+    <button
+        class="study-start-button"
+        onclick="startQuizAfterStudy()">
         練習を始める
     </button>
+
+    <button
+        id="next-word-button"
+        class="study-arrow-button"
+        onclick="nextStudyWord()">
+        →
+    </button>
+
+</div>
 
     <button onclick="backToVocabularyChapters()">
         Chapter一覧に戻る
