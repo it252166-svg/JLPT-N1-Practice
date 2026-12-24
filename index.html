@@ -19,30 +19,56 @@
     
 <main>
   
+<div class="categories">
 
-    <div class="categories">
-        
-        <button onclick="showShinKanzenChapters()">
-    語彙
-        </button>
+    <button class="study-menu-item"
+        onclick="showShinKanzenChapters()">
+        <span class="menu-icon">📖</span>
+        <span class="menu-text">
+            <strong>Vocabulary</strong>
+            <small>Words & Meanings</small>
+        </span>
+        <span class="menu-arrow">›</span>
+    </button>
 
-        <button onclick="showShinKanzenGrammarChapters()">
-    文法
-</button>
+    <button class="study-menu-item"
+        onclick="showShinKanzenGrammarChapters()">
+        <span class="menu-icon">✎</span>
+        <span class="menu-text">
+            <strong>Grammar</strong>
+            <small>Grammar Patterns</small>
+        </span>
+        <span class="menu-arrow">›</span>
+    </button>
 
-        <button onclick="selectCategory('reading')">
-            読解
-        </button>
+    <button class="study-menu-item"
+        onclick="selectCategory('reading')">
+        <span class="menu-icon">📚</span>
+        <span class="menu-text">
+            <strong>Reading</strong>
+            <small>Reading Practice</small>
+        </span>
+        <span class="menu-arrow">›</span>
+    </button>
 
-        <button onclick="selectCategory('listening')">
-            聴解
-        </button>
-        
-<button id="review-button" onclick="showReview()">
-    間違えた問題を復習
-</button>
+    <button class="study-menu-item"
+        onclick="selectCategory('listening')">
+        <span class="menu-icon">🎧</span>
+        <span class="menu-text">
+            <strong>Listening</strong>
+            <small>Listening Practice</small>
+        </span>
+        <span class="menu-arrow">›</span>
+    </button>
 
-    </div>
+    <button id="review-button"
+        onclick="showReview()">
+        <span>↻</span>
+        Review Mistakes
+        <span class="menu-arrow">›</span>
+    </button>
+
+</div>
     <!-- Vocabulary Chapter Screen -->
 <section id="chapter-screen" hidden>
 
@@ -51,7 +77,7 @@
 </button>
     <h2 id="chapter-title">Vocabulary Chapters</h2>
 
-    <p>Chapterを選んでください。</p>
+    <p>Select a Chapter</p>
 
     <div id="chapter-list" class="chapter-list"></div>
 
@@ -63,20 +89,24 @@
     </button>
 
 
-    <p>Chapterを選んでください。</p>
+    <p>Select a Chapter</p>
 
     <div id="shin-kanzen-chapter-list" class="chapter-list"></div>
 
 
 
 </section>
+
+
 <!-- 新完全マスター 文法 Chapter Screen -->
 <section id="shin-kanzen-grammar-chapter-screen" hidden>
+
     <button class="back-button" onclick="backToCategories()">
         <span class="back-icon">‹</span>
     </button>
 
-    <p>Chapterを選んでください。</p>
+
+    <p>Select a Chapter</p>
 
     <div
         id="shin-kanzen-grammar-chapter-list"
@@ -84,66 +114,113 @@
     </div>
 
 </section>
+
+
+
 <!-- 新完全マスター 文法 Study Screen -->
 <section id="shin-kanzen-grammar-study-screen" hidden>
 
-    <h2 id="shin-grammar-study-chapter-title">
-        新完全マスター N1 文法
-    </h2>
+    <!-- Progress -->
+   <div class="grammar-study-progress">
 
-    <h3>文法学習</h3>
+    <span id="shin-grammar-study-number">
+        文法 1 / 10
+    </span>
 
-    <p id="shin-grammar-study-number">文法 1 / 10</p>
-
-    <div class="vocabulary-card">
-
-        <h2 id="shin-grammar-study-title"></h2>
-
-        <p>
-            接続：
-            <span id="shin-grammar-study-connection"></span>
-        </p>
-
-        <p>
-            意味：
-            <span id="shin-grammar-study-meaning"></span>
-        </p>
-
-        <p>
-            မြန်မာအဓိပ္ပာယ်：
-            <span id="shin-grammar-study-meaning-my"></span>
-        </p>
-
-        <p>
-            例文：
-            <span id="shin-grammar-study-example"></span>
-        </p>
-
-        <p>
-            解説：
-            <span id="shin-grammar-study-explanation"></span>
-        </p>
-
+    <div class="grammar-progress-track">
+        <div
+            id="shin-grammar-progress-fill"
+            class="grammar-progress-fill">
+        </div>
     </div>
-<button id="previous-word-button" onclick="previousStudyWord()">
-        前の単語
-    </button>
 
-    <button id="next-word-button" onclick="nextStudyWord()">
-        次の単語
-    </button>
+</div>
 
-    <hr>
+    <!-- Grammar Card -->
+    <div class="grammar-card">
 
-    <button onclick="startQuizAfterStudy()">
-        練習を始める
-    </button>
+        <!-- Grammar Pattern + Arrow Buttons -->
+        <div class="grammar-pattern">
 
-   <button class="back-button" onclick="showShinKanzenGrammarChapters()">
-    <span class="back-icon">‹</span>
+            <button
+                id="previous-shin-grammar-button"
+                class="grammar-arrow-button"
+                onclick="previousShinKanzenGrammarItem()"
+                aria-label="前の文法">
+                ←
+            </button>
+
+            <h2 id="shin-grammar-study-title"></h2>
+
+            <button
+                id="next-shin-grammar-button"
+                class="grammar-arrow-button"
+                onclick="nextShinKanzenGrammarItem()"
+                aria-label="次の文法">
+                →
+            </button>
+
+        </div>
+
+        <!-- Grammar Details -->
+        <div class="grammar-detail">
+
+            <div class="grammar-detail-item">
+                <span class="grammar-label">接続</span>
+                <p id="shin-grammar-study-connection"></p>
+            </div>
+
+            <div class="grammar-detail-item">
+                <span class="grammar-label">意味</span>
+                <p id="shin-grammar-study-meaning"></p>
+            </div>
+
+            <div class="grammar-detail-item">
+                <span class="grammar-label">မြန်မာအဓိပ္ပာယ်</span>
+                <p id="shin-grammar-study-meaning-my"></p>
+            </div>
+
+            <div class="grammar-detail-item">
+                <span class="grammar-label">例文</span>
+                <p id="shin-grammar-study-example"></p>
+            </div>
+
+            <div class="grammar-detail-item">
+                <span class="grammar-label">解説</span>
+                <p id="shin-grammar-study-explanation"></p>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- Bottom Navigation -->
+    <div class="grammar-bottom-navigation">
+
+<button
+    class="grammar-bottom-button grammar-back-button"
+    onclick="showShinKanzenGrammarChapters()">
+    <span>←</span>
+    <span>戻る</span>
 </button>
 
+<button
+    class="grammar-bottom-button grammar-home-button"
+    onclick="backToCategories()">
+    <span>⌂</span>
+    <span>HOME</span>
+</button>
+
+<button
+    class="grammar-bottom-button grammar-exercise-button"
+    onclick="startShinKanzenGrammarQuiz()">
+    <span>📖</span>
+    <span>練習する</span>
+</button>
+    </div>
+
 </section>
+
+
     <!-- 新完全マスター Study Screen -->
 <section id="shin-kanzen-study-screen" hidden>
 <div class="study-header">
@@ -496,43 +573,114 @@
 
 </section>
 
-    <section id="quiz" hidden>
-        <h2 id="category-title"></h2>
+<section id="quiz" class="grammar-quiz" hidden>
 
-        <p id="question-number"></p>
+    <!-- Quiz Header -->
+    <div class="grammar-quiz-header">
 
-        <h3 id="question-text"></h3>
+        <h2 id="category-title">文法</h2>
 
-        <div id="choices"></div>
+        <p id="question-number">問題 1 / 10</p>
 
-        <p id="feedback"></p>
+        <div class="grammar-quiz-progress-track">
+            <div
+                id="grammar-quiz-progress-fill"
+                class="grammar-quiz-progress-fill">
+            </div>
+        </div>
 
-        <button id="next-button" onclick="nextQuestion()" hidden>
-            次の問題
-        </button>
+    </div>
+
+    <!-- Question Navigation + Card -->
+    <div class="grammar-question-navigation">
+
         <button
-    id="exit-button"
-    onclick="exitQuiz()">
-    途中で終了
-</button>
+            id="previous-question-button"
+            class="grammar-question-arrow"
+            onclick="previousQuestion()"
+            aria-label="前の問題">
+            ‹
+        </button>
 
-<div id="result" hidden>
-    <h2>テスト結果</h2>
+        <div class="grammar-question-card">
+            <h3 id="question-text"></h3>
+        </div>
 
-    <p id="result-score"></p>
+        <button
+            id="next-button"
+            class="grammar-question-arrow"
+            onclick="nextQuestion()"
+            aria-label="次の問題"
+            hidden>
+            ›
+        </button>
 
-    <p id="result-percent"></p>
+    </div>
 
-    <button onclick="retryQuiz()">
-        もう一度挑戦
-    </button>
+    <!-- Choices -->
+    <div id="choices" class="grammar-quiz-choices"></div>
 
-    <button onclick="backToCategories()">
-        カテゴリー選択に戻る
-    </button>
-</div>
+    <!-- Feedback -->
+    <div id="feedback" class="grammar-quiz-feedback"></div>
 
-    </section>
+    <!-- Result -->
+    <div id="result" hidden>
+
+        <h2>テスト結果</h2>
+
+        <p id="result-score"></p>
+
+        <p id="result-percent"></p>
+
+        <button onclick="retryQuiz()">
+            もう一度挑戦
+        </button>
+
+        <button onclick="backToCategories()">
+            カテゴリー選択に戻る
+        </button>
+
+    </div>
+
+    <!-- Fixed Bottom Navigation -->
+    <div class="grammar-quiz-bottom-navigation">
+
+        <button
+            class="grammar-quiz-bottom-button"
+            onclick="showShinKanzenGrammarChapters()"
+            aria-label="戻る"
+            title="戻る">
+
+            <span class="bottom-icon">←</span>
+            <span>戻る</span>
+
+        </button>
+
+        <button
+            class="grammar-quiz-bottom-button"
+            onclick="backToCategories()"
+            aria-label="HOME"
+            title="HOME">
+
+            <span class="bottom-icon">⌂</span>
+            <span>HOME</span>
+
+        </button>
+
+        <button
+            class="grammar-quiz-bottom-button"
+            onclick="returnToGrammarStudy()"
+            aria-label="文法学習"
+            title="文法学習">
+
+            <span class="bottom-icon">📖</span>
+            <span>文法学習</span>
+
+        </button>
+
+    </div>
+
+</section>
 
     <p id="message">Choose What to Study</p>
 </main>
